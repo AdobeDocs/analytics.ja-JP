@@ -47,7 +47,7 @@ ht-degree: 41%
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Networkでは、Edge Networkを介して送信されるデータにボットスコアを追加する[ ボット検出サービス ](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を個別に提供しています。 Edge Networkを通じて送信されたAnalytics データは両方のシステムを経由しますが、Analytics ボットルールではボットスコアは使用されません。 どちらのシステムもIAB ボットリストを使用できますが、データストリームボット検出は独自のルールとシグナルベースの検出もサポートしているため、結果が異なる場合があります。 Analytics レポートでボットスコアを使用するには、[Edge Network ボットスコアの使用](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score)を参照してください。
+>Adobe Experience Platform Edge Networkでは、Edge Networkを介して送信されるデータにボットスコアを追加する[&#x200B; ボット検出サービス &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を個別に提供しています。 Edge Networkを通じて送信されたAnalytics データは両方のシステムを経由しますが、Analytics ボットルールではボットスコアは使用されません。 どちらのシステムもIAB ボットリストを使用できますが、データストリームボット検出は独自のルールとシグナルベースの検出もサポートしているため、結果が異なる場合があります。 Analytics レポートでボットスコアを使用するには、[Edge Network ボットスコアの使用](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score)を参照してください。
 
 ## ボットルールの更新またはアップロード
 
@@ -58,7 +58,7 @@ ht-degree: 41%
 
 >[!BEGINSHADEBOX]
 
-デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [ ボットルールの設定](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}を参照してください。
+デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [&#x200B; ボットルールの設定](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}を参照してください。
 
 >[!ENDSHADEBOX]
 
@@ -75,15 +75,15 @@ ht-degree: 41%
 
      少なくともこのオプションを選択することをお勧めします。
 
-     詳細については、以下の「[標準IAB ボットルール ](#standard-iab-bot-rules)」の節を参照してください。
+     詳細については、以下の「[標準IAB ボットルール &#x200B;](#standard-iab-bot-rules)」の節を参照してください。
 
    * Select [!UICONTROL **Add Rule**]&#x200B;を使用して、ユーザーエージェント、IP アドレス、IP範囲に基づいてカスタムボットルールを定義および追加します。
 
-     詳細については、以下の「[ カスタムボットルール ](#custom-bot-rules)」の節を参照してください。
+     詳細については、以下の「[&#x200B; カスタムボットルール &#x200B;](#custom-bot-rules)」の節を参照してください。
 
    * [!UICONTROL **Select CSV ボットファイルの横にある**]&#x200B;領域を読み込むには、[!UICONTROL **ファイルを選択**]&#x200B;し、ボットルールを定義するCSV ファイルを選択します。
 
-     詳細については、以下の「[ ボットルールをアップロード ](#upload-bot-rules)」の節を参照してください。
+     詳細については、以下の「[&#x200B; ボットルールをアップロード &#x200B;](#upload-bot-rules)」の節を参照してください。
 
 1. 「[!UICONTROL **保存**]」を選択します。
 
@@ -95,7 +95,7 @@ ht-degree: 41%
 
 アドビは詳細な IAB ボットリストをお客様に提供できませんが、ボットレポートを使用して、サイトにアクセスしたボットのリストを表示できます。 ボットを IAB リストに送信するには、[IAB](https://www.iab.com) にアクセスします。
 
-レポートスイートで標準IAB ボットルールを有効にする方法について詳しくは、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
+レポートスイートで標準IAB ボットルールを有効にする方法について詳しくは、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
 
 ## カスタムボットルール
 
@@ -103,7 +103,7 @@ ht-degree: 41%
 >
 >ユーザーインターフェイスでは、500 件のルールを手動で定義できます。 この制限を超える場合は、「ファイルのインポート」および「ボットルールをエクスポート」オプションを使用して、ルールを一括処理する必要があります。
 
-カスタムボットルールを使用すると、定義したトラフィックベースの条件をフィルタリングできます。 レポートスイートでカスタムボットルールを有効にするプロセスを開始するには、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
+カスタムボットルールを使用すると、定義したトラフィックベースの条件をフィルタリングできます。 レポートスイートでカスタムボットルールを有効にするプロセスを開始するには、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
 
 カスタムボットルールは、次の条件タイプを使用して定義されます。
 
@@ -144,7 +144,7 @@ ht-degree: 41%
 
 ボットルールを一括インポートするには、ルールを定義するCSV ファイルをアップロードします。
 
-1. ボットルールをレポートスイートにアップロードするプロセスを開始するには、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
+1. ボットルールをレポートスイートにアップロードするプロセスを開始するには、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
 
 1. スプレッドシートの1行目に、表示される順序で、次の列を含むCSV ファイルを作成します。
 

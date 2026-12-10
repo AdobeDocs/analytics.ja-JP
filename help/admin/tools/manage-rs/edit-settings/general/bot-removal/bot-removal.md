@@ -48,17 +48,17 @@ Adobe Analyticsには、レポートからボットトラフィックを削除�
 | 標準 IAB ボットルール | 「**[!UICONTROL IAB ボットフィルタリングルールを有効にする]**」を選択すると、[IAB](https://www.iab.com/)（International Advertising Bureau）の「International Spiders &amp; Bots Lists」を使用してボットトラフィックを削除します。 ほとんどのお客様は、少なくともこのオプションを選択します。 |
 | カスタムボットルール | ユーザーエージェント、IP アドレス、または IP 範囲に基づいて、カスタムボットルールを定義して追加できます。 |
 
-詳細については、[ ボットルールの理解と設定](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を参照してください。
+詳細については、[&#x200B; ボットルールの理解と設定](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を参照してください。
 
 ## Edge Networkのボットスコアを利用して {#edge-bot-score}
 
-Adobe Experience Platform Edge Networkを通じてAdobe Analyticsにデータを送信する場合は、[ データストリームボット検出](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を使用することもできます。 データストリームボット検出は、`0`から`1`までのボットスコアを各イベントに追加します。`0`は、イベントがボットトラフィックと見なされないことを意味します。 データストリームの設定に応じて、スコアに小数点以下の値を含めることができます。この値は、Edge Networkがボットからイベントを取得する確度を反映しています。
+Adobe Experience Platform Edge Networkを通じてAdobe Analyticsにデータを送信する場合は、[&#x200B; データストリームボット検出](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を使用することもできます。 データストリームボット検出は、`0`から`1`までのボットスコアを各イベントに追加します。`0`は、イベントがボットトラフィックと見なされないことを意味します。 データストリームの設定に応じて、スコアに小数点以下の値を含めることができます。この値は、Edge Networkがボットからイベントを取得する確度を反映しています。
 
-Edge Networkを介して送信されたAnalytics データは、両方のシステムを経由します。データストリームのボット検出はボットスコアを追加し、Analyticsはレポートスイートの[ ボットルール ](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を適用します。 Analyticsのボットルールでは、ボットスコアは使用されないため、スコアによってデータがレポートから削除されることはありません。 Analytics ボットルールは、一致するヒットを既に削除するため、ボットスコアは、シグナルベースの検出やデータストリームボット検出ルールによってフラグ付けされたイベントなど、これらのルールがキャッチしないトラフィックに最も役立ちます。 レポートでボットスコアを使用するには：
+Edge Networkを介して送信されたAnalytics データは、両方のシステムを経由します。データストリームのボット検出はボットスコアを追加し、Analyticsはレポートスイートの[&#x200B; ボットルール &#x200B;](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を適用します。 Analyticsのボットルールでは、ボットスコアは使用されないため、スコアによってデータがレポートから削除されることはありません。 Analytics ボットルールは、一致するヒットを既に削除するため、ボットスコアは、シグナルベースの検出やデータストリームボット検出ルールによってフラグ付けされたイベントなど、これらのルールがキャッチしないトラフィックに最も役立ちます。 レポートでボットスコアを使用するには：
 
-1. コンテキスト データ変数`a.x.botdetection.score`をeVarにコピーする[処理ルール ](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md)を作成します。 スコアは、Analyticsが自動的にマッピングする[XDM フィールドの1つではないため、このコンテキストデータ変数として届きます](/help/implement/aep-edge/xdm-var-mapping.md)。`botDetection.score`
+1. コンテキスト データ変数`a.x.botdetection.score`をeVarにコピーする[処理ルール &#x200B;](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md)を作成します。 スコアは、Analyticsが自動的にマッピングする[XDM フィールドの1つではないため、このコンテキストデータ変数として届きます](/help/implement/aep-edge/xdm-var-mapping.md)。`botDetection.score`
 1. EVarの[settings](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md)で、**[!UICONTROL Expire After]**&#x200B;を&#x200B;**[!UICONTROL Hit]**&#x200B;に設定し、各スコアが元のイベントにのみ適用されるようにします。
-1. [ ボットトラフィックと見なすボットスコア値を除外するセグメント ](/help/components/segmentation/segmentation-workflow/seg-build.md)を作成します。 セグメントをAnalysis Workspace プロジェクトに適用するか、[仮想レポートスイート ](/help/components/vrs/vrs-about.md)で使用して、すべてのレポートからそのトラフィックを削除します。
+1. [&#x200B; ボットトラフィックと見なすボットスコア値を除外するセグメント &#x200B;](/help/components/segmentation/segmentation-workflow/seg-build.md)を作成します。 セグメントをAnalysis Workspace プロジェクトに適用するか、[仮想レポートスイート &#x200B;](/help/components/vrs/vrs-about.md)で使用して、すべてのレポートからそのトラフィックを削除します。
 
 >[!TIP]
 >
@@ -72,7 +72,7 @@ Edge Networkを介して送信されたAnalytics データは、両方のシス�
 
 ### 手順1：訪問者のECIDを新しい宣言されたIDに渡す {#step-1-pass-your-visitors-experience-cloud-id-into-a-new-declared-id}
 
-まず、[People コアサービス](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja)で新しい宣言済み ID を作成します。 訪問者のECIDをこの新しい宣言されたIDに渡します。このIDは、Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=ja)の[ タグを使用すると、すばやく簡単に実行できます。 宣言済み ID に「ECID」という名前を使用するとします。
+まず、[People コアサービス](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja)で新しい宣言済み ID を作成します。 訪問者のECIDをこの新しい宣言されたIDに渡します。このIDは、Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=ja)の タグを使用すると、すばやく簡単に実行できます。 宣言済み ID に「ECID」という名前を使用するとします。
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-cust-attr-setup.png)
 
@@ -103,7 +103,7 @@ Data Warehouse レポートが届いたら、履歴データからフィルタ�
 * **ECID**：この列ヘッダーが、上記の新しい宣言済み ID に付けた名前と一致することを確認してください。
 * **ボットフラグ**：顧客属性スキーマディメンションとして「ボットフラグ」を追加します。
 
-この.CSV ファイルを顧客属性のインポート ファイルとして使用し、この[ ブログ記事](https://blog.adobe.com/en/publish/2016/10/20/link-digital-behavior-customers)で説明されているように、レポートスイートを顧客属性に登録します。
+この.CSV ファイルを顧客属性のインポート ファイルとして使用し、この[&#x200B; ブログ記事](https://blog.adobe.com/en/publish/2016/10/20/link-digital-behavior-customers)で説明されているように、レポートスイートを顧客属性に登録します。
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-csv-4.png)
 
@@ -115,7 +115,7 @@ Data Warehouse レポートが届いたら、履歴データからフィルタ�
 
 ### 手順6：このセグメントを仮想レポートスイートフィルターとして使用する
 
-最後に、このセグメントを使用して識別されたボットを除外する[仮想レポートスイート ](/help/components/vrs/vrs-about.md)を作成します。
+最後に、このセグメントを使用して識別されたボットを除外する[仮想レポートスイート &#x200B;](/help/components/vrs/vrs-about.md)を作成します。
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-vrs.png)
 
