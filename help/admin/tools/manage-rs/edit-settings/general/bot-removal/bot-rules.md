@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
+source-git-commit: 3212b6e570278c2c9143306303cf9e949bc2fd52
 workflow-type: tm+mt
-source-wordcount: 1699
-ht-degree: 42%
-
+source-wordcount: '1731'
+ht-degree: 41%
 ---
-
 # ボットルールの理解と設定
 
 ボットルールを使用すると、既知のスパイダーやボットによって生成されるトラフィックをレポートスイートから削除できます。 ボットトラフィックを削除すると、web サイト上のユーザーアクティビティをより正確に測定できます。
@@ -49,7 +47,7 @@ ht-degree: 42%
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Networkでは、ボットからのヒットを識別するようにラベル付けする[&#x200B; ボット検出サービス &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html?lang=ja)を提供しています。 Adobe Analyticsで使用されるボット検出プロセスは個別であり、Edge Networkを介して取得されるデータに含まれるボットスコアを参照しません。 ただし、2つのシステムで同じIAB ボットリストを使用します。
+>Adobe Experience Platform Edge Networkでは、Edge Networkを介して送信されるデータにボットスコアを追加する[ ボット検出サービス ](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を個別に提供しています。 Edge Networkを通じて送信されたAnalytics データは両方のシステムを経由しますが、Analytics ボットルールではボットスコアは使用されません。 どちらのシステムもIAB ボットリストを使用できますが、データストリームボット検出は独自のルールとシグナルベースの検出もサポートしているため、結果が異なる場合があります。 Analytics レポートでボットスコアを使用するには、[Edge Network ボットスコアの使用](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score)を参照してください。
 
 ## ボットルールの更新またはアップロード
 
@@ -60,7 +58,7 @@ ht-degree: 42%
 
 >[!BEGINSHADEBOX]
 
-デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [&#x200B; ボットルールの設定](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}を参照してください。
+デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [ ボットルールの設定](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}を参照してください。
 
 >[!ENDSHADEBOX]
 
@@ -69,23 +67,23 @@ ht-degree: 42%
 
 1. **[!UICONTROL Analytics]** > **[!UICONTROL 管理者]** > **[!UICONTROL レポートスイート]**&#x200B;に移動します。
 
-1. ボットルールを更新するレポートスイートを選択し、**[!UICONTROL 設定を編集]** > **[!UICONTROL 一般]** > **[!UICONTROL ボットルール]**&#x200B;を選択します。
+1. ボットルールを更新するレポートスイートをSelectし、**[!UICONTROL 設定を編集]** > **[!UICONTROL 一般]** > **[!UICONTROL ボットルール]**&#x200B;を選択します。
 
 1. 次のいずれかのオプションを使用して、レポートスイートのボットルールを更新またはアップロードします。
 
-   * 「[!UICONTROL **IAB ボットフィルタリングルールを有効にする**]」を選択して、IAB （国際Advertising局）のInternational Spiders &amp; Bots Listのボットを削除し、ボットトラフィックを削除します。
+   * Select [!UICONTROL **IAB ボットフィルタリングルール**]&#x200B;を有効にして、IAB （国際Advertising局）のInternational Spiders &amp; Bots Listのボットを削除し、ボットトラフィックを削除します。
 
      少なくともこのオプションを選択することをお勧めします。
 
-     詳細については、以下の「[標準IAB ボットルール &#x200B;](#standard-iab-bot-rules)」の節を参照してください。
+     詳細については、以下の「[標準IAB ボットルール ](#standard-iab-bot-rules)」の節を参照してください。
 
-   * [!UICONTROL **ルールを追加**]&#x200B;を選択して、ユーザーエージェント、IP アドレス、またはIP範囲に基づいてカスタムボットルールを定義および追加します。
+   * Select [!UICONTROL **Add Rule**]&#x200B;を使用して、ユーザーエージェント、IP アドレス、IP範囲に基づいてカスタムボットルールを定義および追加します。
 
-     詳細については、以下の「[&#x200B; カスタムボットルール &#x200B;](#custom-bot-rules)」の節を参照してください。
+     詳細については、以下の「[ カスタムボットルール ](#custom-bot-rules)」の節を参照してください。
 
-   * [!UICONTROL **インポートするCSV ボットファイルを選択**]&#x200B;領域の横にある&#x200B;[!UICONTROL **ファイルを選択**]&#x200B;し、ボットルールを定義するCSV ファイルを選択します。
+   * [!UICONTROL **Select CSV ボットファイルの横にある**]&#x200B;領域を読み込むには、[!UICONTROL **ファイルを選択**]&#x200B;し、ボットルールを定義するCSV ファイルを選択します。
 
-     詳細については、以下の「[&#x200B; ボットルールをアップロード &#x200B;](#upload-bot-rules)」の節を参照してください。
+     詳細については、以下の「[ ボットルールをアップロード ](#upload-bot-rules)」の節を参照してください。
 
 1. 「[!UICONTROL **保存**]」を選択します。
 
@@ -97,7 +95,7 @@ ht-degree: 42%
 
 アドビは詳細な IAB ボットリストをお客様に提供できませんが、ボットレポートを使用して、サイトにアクセスしたボットのリストを表示できます。 ボットを IAB リストに送信するには、[IAB](https://www.iab.com) にアクセスします。
 
-レポートスイートで標準IAB ボットルールを有効にする方法について詳しくは、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
+レポートスイートで標準IAB ボットルールを有効にする方法について詳しくは、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
 
 ## カスタムボットルール
 
@@ -105,7 +103,7 @@ ht-degree: 42%
 >
 >ユーザーインターフェイスでは、500 件のルールを手動で定義できます。 この制限を超える場合は、「ファイルのインポート」および「ボットルールをエクスポート」オプションを使用して、ルールを一括処理する必要があります。
 
-カスタムボットルールを使用すると、定義したトラフィックベースの条件をフィルタリングできます。 レポートスイートでカスタムボットルールを有効にするプロセスを開始するには、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
+カスタムボットルールを使用すると、定義したトラフィックベースの条件をフィルタリングできます。 レポートスイートでカスタムボットルールを有効にするプロセスを開始するには、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
 
 カスタムボットルールは、次の条件タイプを使用して定義されます。
 
@@ -146,7 +144,7 @@ ht-degree: 42%
 
 ボットルールを一括インポートするには、ルールを定義するCSV ファイルをアップロードします。
 
-1. ボットルールをレポートスイートにアップロードするプロセスを開始するには、[&#x200B; ボットルールの更新またはアップロード &#x200B;](#update-or-upload-bot-rules)を参照してください。
+1. ボットルールをレポートスイートにアップロードするプロセスを開始するには、[ ボットルールの更新またはアップロード ](#update-or-upload-bot-rules)を参照してください。
 
 1. スプレッドシートの1行目に、表示される順序で、次の列を含むCSV ファイルを作成します。
 
@@ -173,11 +171,11 @@ ht-degree: 42%
 
    * **IP 範囲の一致**：IP の開始値列と IP の終了値列を使用して、IP アドレスの範囲を定義します。 IP 範囲の一致にワイルドカードを使用できます（例：`10.10.10.*` から `10.10.20.*`） 「一致ルール」、「以下を含むエージェント」、「以下を含まないエージェント」は空にする必要があります。
 
-1. Report Suite Managerのボットルールページで、[!UICONTROL **インポートするCSV ボットファイルを選択**]&#x200B;領域の横にある&#x200B;[!UICONTROL **ファイルを選択**]&#x200B;し、インポートするボットルールを定義するCSV ファイルを選択します。
+1. Report Suite Managerのボットルール ページで、[!UICONTROL **Select CSV ボットファイルを読み込む**]&#x200B;領域の横にある&#x200B;[!UICONTROL **ファイルを選択**]&#x200B;し、読み込むボットルールを定義するCSV ファイルを選択します。
 
-1. （オプション）既存のルールをすべて削除し、アップロードファイルで定義されているルールに置き換えるには、**[!UICONTROL 既存のルールを上書き]** チェックボックスを選択します。
+1. （オプション）「**[!UICONTROL 既存のルールを上書き]**」チェックボックスをSelectして、既存のルールをすべて削除し、アップロードファイルで定義されているルールに置き換えます。
 
-1. 「[!UICONTROL **ファイルを読み込み**]」を選択します。
+1. Select [!UICONTROL **ファイルを読み込み**]。
 
 1. [!UICONTROL **ルールセット**]&#x200B;領域で、読み込まれたルールを確認します。
 
@@ -189,9 +187,9 @@ UIで定義されたすべてのルールをCSV形式で書き出すには、次
 
 1. **[!UICONTROL Analytics]** > **[!UICONTROL 管理者]** > **[!UICONTROL レポートスイート]**&#x200B;に移動します。
 
-1. 書き出すボットルールを含むレポートスイートを選択し、**[!UICONTROL 設定を編集]** > **[!UICONTROL 一般]** > **[!UICONTROL ボットルール]**&#x200B;を選択します。
+1. 書き出すボットルールを含むレポートスイートをSelectし、**[!UICONTROL 設定を編集]** > **[!UICONTROL 一般]** > **[!UICONTROL ボットルール]**&#x200B;を選択します。
 
-1. 「**[!UICONTROL ボットルールを書き出し]**」を選択し、CSV ファイルをファイルシステムに保存します。
+1. Select **[!UICONTROL ボットルール]**&#x200B;を書き出してから、CSV ファイルをファイルシステムに保存します。
 
 ## データ収集に対するボットルールの影響 {#section_F01A3130E7A04A9993371CF26F6586F2}
 
