@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # Adobe Analytics でのボットの削除
 
@@ -49,6 +49,22 @@ Adobe Analyticsには、レポートからボットトラフィックを削除�
 | カスタムボットルール | ユーザーエージェント、IP アドレス、または IP 範囲に基づいて、カスタムボットルールを定義して追加できます。 |
 
 詳細については、[&#x200B; ボットルールの理解と設定](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を参照してください。
+
+## Edge Networkのボットスコアを利用して {#edge-bot-score}
+
+Adobe Experience Platform Edge Networkを通じてAdobe Analyticsにデータを送信する場合は、[&#x200B; データストリームボット検出](https://experienceleague.adobe.com/ja/docs/experience-platform/datastreams/bot-detection)を使用することもできます。 データストリームボット検出は、`0`から`1`までのボットスコアを各イベントに追加します。`0`は、イベントがボットトラフィックと見なされないことを意味します。 データストリームの設定に応じて、スコアに小数点以下の値を含めることができます。この値は、Edge Networkがボットからイベントを取得する確度を反映しています。
+
+Edge Networkを介して送信されたAnalytics データは、両方のシステムを経由します。データストリームのボット検出はボットスコアを追加し、Analyticsはレポートスイートの[&#x200B; ボットルール &#x200B;](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)を適用します。 Analyticsのボットルールでは、ボットスコアは使用されないため、スコアによってデータがレポートから削除されることはありません。 Analytics ボットルールは、一致するヒットを既に削除するため、ボットスコアは、シグナルベースの検出やデータストリームボット検出ルールによってフラグ付けされたイベントなど、これらのルールがキャッチしないトラフィックに最も役立ちます。 レポートでボットスコアを使用するには：
+
+1. コンテキスト データ変数`a.x.botdetection.score`をeVarにコピーする[処理ルール &#x200B;](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md)を作成します。 スコアは、Analyticsが自動的にマッピングする[XDM フィールドの1つではないため、このコンテキストデータ変数として届きます](/help/implement/aep-edge/xdm-var-mapping.md)。`botDetection.score`
+1. EVarの[settings](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md)で、**[!UICONTROL Expire After]**&#x200B;を&#x200B;**[!UICONTROL Hit]**&#x200B;に設定し、各スコアが元のイベントにのみ適用されるようにします。
+1. [&#x200B; ボットトラフィックと見なすボットスコア値を除外するセグメント &#x200B;](/help/components/segmentation/segmentation-workflow/seg-build.md)を作成します。 セグメントをAnalysis Workspace プロジェクトに適用するか、[仮想レポートスイート &#x200B;](/help/components/vrs/vrs-about.md)で使用して、すべてのレポートからそのトラフィックを削除します。
+
+>[!TIP]
+>
+>eVarの値はテキストであるため、セグメントはボットスコアを数値で比較することはできません。 代わりにテキスト演算子を使用します。例えば、**[!UICONTROL equals]** `1`または&#x200B;**[!UICONTROL は]** `0.9`で始まります。
+
+一致したボットまたはルールの名前を報告するには、`a.x.botdetection.name`を2番目のeVarにマッピングします。
 
 ## アドビツールを組み合わせて使用
 
