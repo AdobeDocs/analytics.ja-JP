@@ -22,14 +22,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 32%
+source-wordcount: '1387'
+ht-degree: 28%
 ---
 # セグメントの比較演算子
 
-セグメントビルダーでは、選択した演算子を使用して値を比較および制約できます。 演算子には、[標準](#standard-operators)、[Data Warehouse](#data-warehouse-operators)、[個別カウント &#x200B;](#distinct-count-operators)の3つのカテゴリがあります。
+セグメントビルダーでは、選択した演算子を使用して値を比較および制約できます。 演算子には、[標準](#standard-operators)、[Data Warehouse](#data-warehouse-operators)、[個別カウント ](#distinct-count-operators)の3つのカテゴリがあります。
 
 選択した演算子に応じて、次の操作を行います。
 
@@ -39,7 +39,7 @@ ht-degree: 32%
 
 使用可能な値を検証する演算子（**[!UICONTROL 等しい]**&#x200B;など）の値を入力し、その値がコンポーネントで使用可能な値と一致しない場合、![AlertRed](/help/assets/icons/AlertRed.svg) アイコンが表示されます。 ドロップダウンメニューから値を選択するか、**[!UICONTROL _Enter_]**&#x200B;を押して値を入力します。
 
-![&#x200B; セグメントが](assets/segment-operator-equals.png)に等しい
+![ セグメントが](assets/segment-operator-equals.png)に等しい
 
 ## ワイルドカード
 
@@ -49,6 +49,18 @@ ht-degree: 32%
 
 * セグメントルール **[!UICONTROL ページ名]** **[!UICONTROL 一致]** `* product`は、上記のページ名と一致します。
 * ただし、ルール **[!UICONTROL ページ名]** **[!UICONTROL は]** `My \* product`と一致し、ページ名&#x200B;*マイ*&#x200B;製品*のみと一致します。
+
+## セグメント値のスペース {#spaces}
+
+{{release-limited-testing-section}}
+
+セグメントは、入力した値の一部としてスペースを扱います。 これには、値の先頭、中央、または末尾のスペースが含まれます。
+
+* **値の先頭または末尾のスペース**：値の先頭または末尾のスペースは、値が一致するものを変更します。 例えば、アプリ ID ディメンションに`MyApp 1.4.2`と`MyApp 2.21.0`の値が含まれており、すべてのバージョン 1 リリースを除外するとします。
+  * **[!UICONTROL アプリ ID]** **[!UICONTROL には]** ` 1.`が含まれていません（`1.`に続くスペース）。`MyApp 1.4.2`は除外されますが、`MyApp 2.21.0`は保持されます。
+  * **[!UICONTROL アプリ ID]** **[!UICONTROL には]** `1.`が含まれていません（スペースなし）。両方の値は除外されます。`2.21.0`にも`1.`が含まれているためです。
+* **単語間のスペース**: **[!UICONTROL contains]**&#x200B;演算子は、単語間のスペースを含む全体の値を評価します。 例えば、**[!UICONTROL ページ名]** **[!UICONTROL には]**&#x200B;が含まれ、*勤務時間*&#x200B;と一致しますが、*コメントを投稿*&#x200B;または&#x200B;*オフィスの場所*&#x200B;には一致しません。 `post office`複数の単語のいずれかを含む項目を一致させるには、**[!UICONTROL に]**&#x200B;のいずれかを含めるを使用します。
+* **スペースのみを含む値**: スペースのみで構成される値は、他の値と同様に評価されます。 例えば、**[!UICONTROL ページ名]** **[!UICONTROL には]**&#x200B;が含まれ、1つのスペースがスペースを含む任意のページ名と一致します。
 
 ## 標準演算子
 
@@ -65,11 +77,11 @@ ht-degree: 32%
 | **[!UICONTROL には]**&#x200B;のいずれかが含まれます | サブストリングと比較して、結合または独立して識別された複数の値を含む項目を返します。 例えば、この演算子を使用して`Search Results`と入力すると、*検索結果*、*検索結果*、*検索*、*結果*&#x200B;と一致します。 これは、*検索*&#x200B;または&#x200B;*結果*&#x200B;が一緒に、または個別に見つかった場合に一致します。 この演算子の入力フィールドは、スペースで区切られます（100 語）。 |
 | **[!UICONTROL には]**&#x200B;のいずれも含まれていません | サブストリングに基づいて項目を識別し、これらのサブストリングを含まない値を返します。 複数の結合値または値を個別に識別できます。 例えば、**[!UICONTROL ページ名]** ディメンションに`Search Results`と入力すると、*検索結果* s、*検索結果*、*検索*、*結果*&#x200B;に一致し、*検索*&#x200B;または&#x200B;*結果*&#x200B;が同時にまたは個別に検索されます。 次に、これらのサブ文字列を含む項目が除外されます。 この演算子の入力フィールドは、スペースで区切られます（100 語）。 |
 | **[!UICONTROL が]**&#x200B;で始まります | 入力された文字列値で始まる項目を返します。 |
-| **[!UICONTROL が]**&#x200B;で始まりません | 入力された文字列値で始まらないすべての項目を返します。 これは、**演算子で始まる**&#x200B;の逆です。 |
+| **[!UICONTROL が]**&#x200B;で始まりません | 入力された文字列値で始まらないすべての項目を返します。 これは、]**演算子で始まる**[!UICONTROL &#x200B;の逆です。 |
 | **[!UICONTROL は]**&#x200B;で終わります | 文字列値で終わる項目を返します。 |
 | **[!UICONTROL が]**&#x200B;で終わりません | 入力された文字列値で終わらないすべての項目を返します。 これは&#x200B;**[!UICONTROL の逆で、]**&#x200B;演算子で終わります。 |
-| **[!UICONTROL 一致]** | 指定された数値または文字列の値に基づいて、完全に一致する項目を返します。 **[!UICONTROL matches]**&#x200B;句では、Adobe AnalyticsとCustomer Journey Analyticsで大文字と小文字が区別されます。 **メモ**: [&#x200B; ワイルドカード &#x200B;](#wildcards) （グロビング）機能を使用する場合は、この演算子を使用します。 「グロビング」の例：<ul><li>`a*e` は、`ae`、`abcde`、`adobe`、`a whole sentence` と一致します。</li><li>`adob*` は、`adobe`、`adobe analytics`、 `adobo recipe` と一致します。</li><li>`*dobe` は、`dobe`、`adobe`、`cute little dobe` と一致します。</li></ul> |
-| **[!UICONTROL が]**&#x200B;と一致しません | 入力された値の完全一致を含まない項目をすべて返します。 注意：[&#x200B; ワイルドカード &#x200B;](#wildcards) （グロビング）機能を使用する場合は、この演算子を使用します。 |
+| **[!UICONTROL 一致]** | 指定された数値または文字列の値に基づいて、完全に一致する項目を返します。 **[!UICONTROL matches]**&#x200B;句では、Adobe AnalyticsとCustomer Journey Analyticsで大文字と小文字が区別されます。 **メモ**: [ ワイルドカード ](#wildcards) （グロビング）機能を使用する場合は、この演算子を使用します。 「グロビング」の例：<ul><li>`a*e` は、`ae`、`abcde`、`adobe`、`a whole sentence` と一致します。</li><li>`adob*` は、`adobe`、`adobe analytics`、 `adobo recipe` と一致します。</li><li>`*dobe` は、`dobe`、`adobe`、`cute little dobe` と一致します。</li></ul> |
+| **[!UICONTROL が]**&#x200B;と一致しません | 入力された値の完全一致を含まない項目をすべて返します。 注意：[ ワイルドカード ](#wildcards) （グロビング）機能を使用する場合は、この演算子を使用します。 |
 | **[!UICONTROL 存在]** | 存在する項目の数を返します。 例えば、**[!UICONTROL exist]**&#x200B;演算子を使用して&#x200B;**[!UICONTROL Pages Not Found]** ディメンションを評価すると、存在するエラーページの数が返されます。 |
 | **[!UICONTROL が存在しません]** | 存在しないすべての項目を返します。 例えば、**[!UICONTROL が存在しない]**&#x200B;演算子を使用して&#x200B;**[!UICONTROL ページが見つかりません]** ディメンションを評価する場合、このエラーページが存在しないページの数が返されます。 |
 
@@ -98,6 +110,6 @@ ht-degree: 32%
 
 >[!BEGINSHADEBOX]
 
-デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [個別ディメンション数](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}を参照してください。
+デモ動画については、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [個別ディメンション数](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}を参照してください。
 
 >[!ENDSHADEBOX]
