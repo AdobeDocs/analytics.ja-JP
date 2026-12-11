@@ -33,11 +33,9 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 259
+source-wordcount: '259'
 ht-degree: 22%
-
 ---
-
 # リアルタイムレポート
 
 {{legacy-arb}}
@@ -53,8 +51,8 @@ Adobe Analyticsでは、リアルタイムのレポートのために、高頻�
 * カスタムイベント、ショッピングカートイベント、インスタンスを使用できます。
 * 最大20時間の履歴データをリアルタイムで表示。
 
-ユーザーとグループの権限をリアルタイムで尊重。 例えば、収益を表示する権限がない場合、収益データを含むリアルタイムのレポートを表示することはできません。 eVar （コンバージョン指標）はサポートされていません。 リアルタイム権限は、[管理ツール &#x200B;](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md)で有効になっています。
+ユーザーとグループの権限をリアルタイムで尊重。 例えば、収益を表示する権限がない場合、収益データを含むリアルタイムのレポートを表示することはできません。 eVar （コンバージョン指標）はサポートされていません。 リアルタイム権限は、[管理ツール ](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md)で有効になっています。
 
 >[!NOTE]
 >
->[!UICONTROL &#x200B; リアルタイムレポート &#x200B;]は、以前にリリースされた[現在のデータを含める](/help/analyze/legacy-report-builder/options.md) （データ最新性）機能と同じではありません。これは、最終化される前にデータを表示することで、標準レポートの遅延を減らしました。
+>[!UICONTROL  リアルタイムレポート ]は、以前にリリースされた[現在のデータを含める](/help/analyze/legacy-report-builder/options.md) （データ最新性）機能と同じではありません。これは、最終化される前にデータを表示することで、標準レポートの遅延を減らしました。

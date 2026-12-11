@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 1157
+source-wordcount: '1157'
 ht-degree: 90%
-
 ---
-
 # クイックインサイトパネル {#quick-insights-panel}
 
 <!-- markdownlint-disable MD034 -->
@@ -46,19 +44,19 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="workspace_quickinsights_button"
 >title="クイックインサイト"
->abstract="パネルを作成してフリーフォームテーブルとそれに伴うビジュアライゼーションを素早く作成し、インサイトをより迅速に分析して明らかにします。"
+>abstract="パネルを作成してフリーフォームテーブルとそれに伴うビジュアライゼーションをすばやく作成し、インサイトを効率的に分析して明らかにします。"
 
 <!-- markdownlint-enable MD034 -->
 
 
 >[!BEGINSHADEBOX]
 
-_この記事では、_&#x200B;のクイックインサイトパネルについて説明します。![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg)_&#x200B;**Adobe Analytics**。_<br/>_この記事の_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics** バージョンについては、[&#x200B; クイックインサイトパネル &#x200B;](/help/analyze/analysis-workspace/c-panels/quickinsight.md)を参照してください。_
+_この記事では、_&#x200B;のクイックインサイトパネルについて説明します。![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg)_**Adobe Analytics**。_<br/>_この記事の_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics** バージョンについては、[ クイックインサイトパネル ](/help/analyze/analysis-workspace/c-panels/quickinsight.md)を参照してください。_
 
 >[!ENDSHADEBOX]
 
 
-[!UICONTROL クイックインサイト]は、アナリスト以外のユーザーおよび [!UICONTROL Analysis Workspace] の新規ユーザーに対して、ビジネスの質問にすばやく簡単に答える方法を学ぶためのガイダンスを提供します。 また、テーブルを自分で作ることなく、簡単な質問にすばやく答えたいと考える上級ユーザーにとっても優れたツールです。
+[!UICONTROL クイックインサイト]は、アナリスト以外のユーザーおよび [!UICONTROL Analysis Workspace] の新規ユーザーに対して、ビジネスの質問にすばやく簡単に答える方法を学ぶためのガイダンスを提供します。 また、テーブルを自分で作成することなく、簡単な質問にすばやく答えたいと考える上級ユーザーにとっても優れたツールです。
 
 この [!UICONTROL Analysis Workspace] を初めて使用するときは、次のような疑問が生じるかもしれません。
 
@@ -68,7 +66,7 @@ _この記事では、_&#x200B;のクイックインサイトパネルについ�
 * どこにフィルターを作成するか。
 * その他の機能
 
-これらの質問を解決するために、[!UICONTROL &#x200B; クイックインサイト &#x200B;]では、最も人気のあるディメンション、指標、セグメント、日付範囲を示すアルゴリズムを利用しています。 このアルゴリズムは、[!UICONTROL Analysis Workspace] での会社のデータコンポーネント使用状況に基づいています。 実際、以下に示すように、ドロップダウンリストには、「[!UICONTROL 人気]」とタグ付けされたディメンション、指標およびセグメントが表示されます。
+これらの質問を解決するために、[!UICONTROL  クイックインサイト ]では、最も人気のあるディメンション、指標、セグメント、日付範囲を示すアルゴリズムを利用しています。 このアルゴリズムは、[!UICONTROL Analysis Workspace] での会社のデータコンポーネント使用状況に基づいています。 実際、以下に示すように、ドロップダウンリストには、「[!UICONTROL 人気]」とタグ付けされたディメンション、指標およびセグメントが表示されます。
 
 ![クイックインサイトパネル。](assets/popular-tag.png)
 
@@ -77,7 +75,7 @@ _この記事では、_&#x200B;のクイックインサイトパネルについ�
 * データテーブルと付属のビジュアライゼーションを [!UICONTROL Analysis Workspace] で適切に構築できます。
 * [!UICONTROL Analysis Workspace] の基本的なコンポーネントやパーツに関する用語と語彙を学びます。
 * ディメンションのシンプルな分類、複数の指標の追加、[!UICONTROL フリーフォームテーブル]内でのセグメントの比較を簡単に行います。
-* 様々なビジュアライゼーションタイプを変更または試して、分析の検索ツールをすばやく直感的に見つけます。
+* 様々なビジュアライゼーションの種類を変更または試して、分析に最適なツールをすばやく直感的に見つけます。
 
 ## 基本的な主要用語
 
@@ -85,11 +83,11 @@ _この記事では、_&#x200B;のクイックインサイトパネルについ�
 
 | 構築要素（コンポーネント） | 定義 |
 |---|---|
-| **[!UICONTROL ディメンション]** | ディメンションは、プロジェクトで表示、分類、比較できる指標データの説明または特性です。 ディメンションは、ディメンション項目に分類される数以外の値および日付です。 例えば、*ブラウザー*&#x200B;や&#x200B;*ページ*&#x200B;はディメンションです。 |
+| **[!UICONTROL ディメンション]** | ディメンションは、プロジェクトで表示、分類、比較できる指標データの説明または特性です。 ディメンションは、ディメンション項目に分類される数値以外の値および日付です。 例えば、*ブラウザー*&#x200B;や&#x200B;*ページ*&#x200B;はディメンションです。 |
 | **[!UICONTROL ディメンション項目]** | ディメンション項目は、ディメンションの個々の値です。 例えば、ブラウザーディメンションのディメンション項目は、*Chrome*、*Firefox*、*Edge* などです。 |
 | **[!UICONTROL 指標]** | 指標は、ビュー数、クリックスルー数、リロード数、平均滞在時間、数量、注文件数、売上高など、訪問者のアクティビティに関する量的な情報です。 |
 | **[!UICONTROL ビジュアライゼーション]** | Workspace には、データを視覚的に表現する[様々なビジュアライゼーション](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md)が用意されています。 棒グラフ、ドーナツグラフ、ヒストグラム、折れ線グラフ、マップ、散布図などがあります。 |
-| **[!UICONTROL ディメンションの分類]** | ディメンションの分類は、ディメンションを他のディメンションで分類する方法です。 例えば、モバイルデバイスごとに米国の州を分類して、州ごとのモバイルデバイス訪問数を取得できます。 または、モバイルデバイスをモバイルデバイスタイプ、地域、内部キャンペーンなどで分類することもできます。 |
+| **[!UICONTROL ディメンションの分類]** | ディメンションの分類は、あるディメンションを他のディメンションで分類する方法です。 例えば、モバイルデバイスごとに米国の州を分類して、州ごとのモバイルデバイス訪問数を取得できます。 または、モバイルデバイスをモバイルデバイスタイプ、地域、内部キャンペーンなどで分類することもできます。 |
 | **[!UICONTROL セグメント]** | セグメントを使用すると、特性や Web サイトでのインタラクションに基づいて訪問者のサブセットを識別できます。 例えば、次のような条件に基づいて、[!UICONTROL 訪問者]フィルターを作成できます。 <li>属性：ブラウザータイプ、デバイス、訪問回数、国、性別、または</li><li>インタラクション：キャンペーン、キーワード検索、検索エンジン、または</li><li>離脱とエントリ：Facebook、定義済みランディングページ、参照ドメインの訪問者、または</li><li> カスタム変数：フォームフィールド、定義済みのカテゴリ、顧客 ID。 |
 
 ## 使用
@@ -107,7 +105,7 @@ _この記事では、_&#x200B;のクイックインサイトパネルについ�
 
 ### パネル入力
 
-構築ブロックを選択します。
+ビルディングブロックを選択します。
 
 * **[!UICONTROL 分析]** - ディメンション（オレンジ色）を指定
 * **[!UICONTROL 条件]** - 指標（緑色）を指定
@@ -153,13 +151,13 @@ _この記事では、_&#x200B;のクイックインサイトパネルについ�
 
   ![クイックインサイトビルダー結果](assets/qibuilder-result.png)
 
-   * **[!UICONTROL 分類基準]**&#x200B;を使用してディメンションを&#x200B;**[!UICONTROL 分析]**：ディメンションで最大 3 レベルの分類を使用して、必要なデータに掘り下げることができます。 ➊、➋、➌を参照してください。
+  * **[!UICONTROL 分類基準]**&#x200B;を使用してディメンションを&#x200B;**[!UICONTROL 分析]**：ディメンションで最大 3 レベルの分類を使用して、必要なデータに掘り下げることができます。 ➊、➋、➌を参照してください。
 
-   * **[!UICONTROL 条件]**&#x200B;付きで指標を追加：指標は最大 2 つ追加できます。 ➍および➎を参照してください。
+  * **[!UICONTROL 条件]**&#x200B;付きで指標を追加：指標は最大 2 つ追加できます。 ➍および➎を参照してください。
 
-   * **[!UICONTROL フィルター条件]**：さらに最大 2 つのセグメントを追加できます。 例えば、「予約」をセグメントとして追加し、そのセグメントを、比較対象の「頻繁に予約する人」セグメントおよび「初めて利用する人」セグメントと組み合わせます。 ➏、➐、➑を参照してください。
+  * **[!UICONTROL フィルター条件]**：さらに最大 2 つのセグメントを追加できます。 例えば、「予約」をセグメントとして追加し、そのセグメントを、比較対象の「頻繁に予約する人」セグメントおよび「初めて利用する人」セグメントと組み合わせます。 ➏、➐、➑を参照してください。
 
-   * 対象：日付範囲を指定できます。 ➒を参照してください。
+  * 対象：日付範囲を指定できます。 ➒を参照してください。
 
 ## 既知の制限事項
 
@@ -196,7 +194,7 @@ To help with this, and based on your own company's usage of data components in [
 
 Here is a video overview of the [!UICONTROL Quick Insights] panel:
 
->[!VIDEO](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/analysis-workspace/using-panels/quick-insights-panel-in-analysis-workspace)
+>[!VIDEO](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/quick-insights-panel-in-analysis-workspace)
 
 ## Basic key terminology
 

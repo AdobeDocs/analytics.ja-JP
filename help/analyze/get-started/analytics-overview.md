@@ -44,11 +44,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 471
+source-wordcount: '471'
 ht-degree: 100%
-
 ---
-
 # Adobe Analytics の概要
 
 Adobe Analytics を使用すると、組織はデータを収集し、デジタル顧客インタラクションから実用的なインサイトを取得できます。 詳細な分析、汎用性の高いレポート、予測インテリジェンスにより、組織は顧客により優れたエクスペリエンスを作成するために必要なインサイトに満ちた基盤を取得できます。
@@ -83,7 +81,7 @@ Adobe Analytics の基本については、この *Adobe Analytics の概要 - �
 
 ## Customer Journey Analytics でさらに前進
 
-Customer Journey Analytics は、Adobe Experience Platform のデータを使用して Analysis Workspace の機能を活用できる、アドビの次世代の分析ソリューションです。 数年分のデータを分割、フィルター、クエリ、視覚化でき、あらゆる種類のデータスキーマやデータタイプを保持できる Adobe Experience Platform の機能と組み合わせて利用できます。
+Customer Journey Analytics は、Adobe Experience Platform のデータを使用して Analysis Workspace の機能を活用できる、アドビの次世代の分析ソリューションです。 数年分のデータを分類、フィルター、クエリ、視覚化でき、あらゆる種類のデータスキーマやデータタイプを保持できる Adobe Experience Platform の機能と組み合わせて利用できます。
 
 Adobe Analytics と比較した場合の Customer Journey Analytics の利点の一部を以下に示します。
 

@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 1268
+source-wordcount: '1268'
 ht-degree: 87%
-
 ---
-
 # メディア同時視聴者数パネル {#media-concurrent-viewers-panel}
 
 <!-- markdownlint-disable MD034 -->
@@ -62,7 +60,7 @@ ht-degree: 87%
 
 >[!BEGINSHADEBOX]
 
-_この記事では、この記事の_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**&#x200B;版の[&#x200B; メディア同時視聴者数パネル &#x200B;](/help/analyze/analysis-workspace/c-panels/media-concurrent-viewers.md)を参照してください。_![Adobe Analytics](/help/assets/icons/AdobeAnalytics.svg)_&#x200B;**Adobe Analytics Analytics**。_<br/>_ メディア同時視聴者数パネル _を参照してください。
+_この記事では、この記事の_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**&#x200B;版の[ メディア同時視聴者数パネル ](/help/analyze/analysis-workspace/c-panels/media-concurrent-viewers.md)を参照してください。_![Adobe Analytics](/help/assets/icons/AdobeAnalytics.svg)_**Adobe Analytics Analytics**。_<br/>_ メディア同時視聴者数パネル _を参照してください。
 
 >[!ENDSHADEBOX]
 
@@ -83,7 +81,7 @@ Analysis Workspace では、同時視聴者数指標は、セッション数に�
 
 >[!BEGINSHADEBOX]
 
-デモビデオについて詳しくは、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [メディア同時視聴者数パネル](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/analysis-workspace/using-panels/media-concurrent-viewers-panel-in-analysis-workspace){target="_blank"}を参照してください。
+デモビデオについて詳しくは、![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [メディア同時視聴者数パネル](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/media-concurrent-viewers-panel-in-analysis-workspace){target="_blank"}を参照してください。
 
 >[!ENDSHADEBOX]
 
@@ -157,7 +155,7 @@ Analysis Workspace では、同時視聴者数指標は、セッション数に�
 
 >[!MORELIKETHIS]
 >
->[&#x200B; パネルを作成](/help/analyze/analysis-workspace/c-panels/panels.md#create-a-panel)
+>[ パネルを作成](/help/analyze/analysis-workspace/c-panels/panels.md#create-a-panel)
 >[メディア再生に費やした時間パネル](media-playback-time-spent.md)
 >[メディア分平均オーディエンスパネル](average-minute-audience-panel.md)
 >
@@ -172,7 +170,7 @@ The Media Concurrent Viewers panel enables analysis of concurrent viewers over t
 
 Here is a video overview of this panel:
 
->[!VIDEO](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/analysis-workspace/using-panels/media-concurrent-viewers-panel-in-analysis-workspace)
+>[!VIDEO](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/media-concurrent-viewers-panel-in-analysis-workspace)
 
 ## Panel Inputs {#Input}
 

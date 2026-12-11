@@ -34,7 +34,7 @@ AIが主要な発見チャネルに。 ChatGPT、Claude、Copilot、Perplexity�
 >
 >この統合の一環として、ブランドの可視性データの一時的な処理が米国で行われます。 データは、Adobe Analytics コントラクトで設定されたとおりに、指定したリージョンに最終的に保存されます。
 
-顧客ジャーニー分析を個別に使用すると、インバウンド統合が充実し、同じCDN トラフィックデータがAdobe Experience Platformを通じてCustomer Journey Analyticsに格納されます。 この統合は今すぐ利用できます。 [Customer Journey Analyticsとのブランドの可視性統合](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/integrations/bv)を参照してください。 Customer Journey Analyticsを使用している場合は、他のデータセットとブランドの可視性データの結合がサポートされているので、最初にその統合を確認してください。 このガイドで説明するAnalyticsの統合は、Customer Journey Analyticsへのアクセス権やライセンスを持たずにAdobe Analyticsを使用しているお客様向けに設計されています。
+顧客ジャーニー分析を個別に使用すると、インバウンド統合が充実し、同じCDN トラフィックデータがAdobe Experience Platformを通じてCustomer Journey Analyticsに格納されます。 この統合は今すぐ利用できます。 [Customer Journey Analyticsとのブランドの可視性統合](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv)を参照してください。 Customer Journey Analyticsを使用している場合は、他のデータセットとブランドの可視性データの結合がサポートされているので、最初にその統合を確認してください。 このガイドで説明するAnalyticsの統合は、Customer Journey Analyticsへのアクセス権やライセンスを持たずにAdobe Analyticsを使用しているお客様向けに設計されています。
 
 
 ## ユースケース
@@ -79,7 +79,7 @@ Adobe Analyticsとブランドの可視性の連携には、次のふたつの�
 >
 >BYOCDN Log Forwardingは、エージェント型トラフィック分析に使用されるサーバーサイド CDN リクエストデータを提供します。 このデータは、ブラウザーで実行されているJavaScript タグには依存しません。 必要なCDN ログフィードがなければ、コネクタにはレポートスイートに取り込むトラフィックデータはありません。
 >
->詳しくは、[BYOCDN ログ転送リファレンス &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)を参照してください。
+>詳しくは、[BYOCDN ログ転送リファレンス ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)を参照してください。
 
 
 >[!IMPORTANT]
@@ -156,16 +156,16 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 
 1. Adobe Analyticsにログインします。
 1. **[!UICONTROL 管理者]** > **[!UICONTROL レポートスイート]**&#x200B;に移動します。
-1. 接続するレポートスイートを選択します。
-1. **[!UICONTROL 設定を編集]**&#x200B;を選択します。
+1. 連携するレポートスイートをSelectします。
+1. Select **[!UICONTROL 設定を編集]**。
 1. コンテキストメニューから、**[!UICONTROL Adobe Brand Visibility]**&#x200B;を選択します。
 
 コネクタをプロビジョニングするには：
 
-1. 「**Adobe Brand Visibility Data Connectorのプロビジョニング**」を選択します。
+1. Select **Adobe Brand Visibility Data Connectorのプロビジョニング**。
 1. このレポートスイートに追加されるディメンションと指標を確認します（[仕組み](#how-it-works)に記載）。
-1. 「**Adobe Brand Visibility サイトを選択**」で、このレポートスイートに接続するサイトを選択します。 接続すると、サイトの概要データは1時間ごとにこのレポートスイートに同期されます。
-1. 「**有効にする**」を選択します。
+1. **Select Adobe Brand Visibility サイト**&#x200B;で、このレポートスイートに接続するサイトを選択します。 接続すると、サイトの概要データは1時間ごとにこのレポートスイートに同期されます。
+1. Select **有効**。
 
    有効にすると、これらの変数をこのレポートスイートから削除することはできません。 コネクタを有効にすると、90日間のバックフィルが開始され、過去90日間のAdobe Brand Visibility データがこのレポートスイートに読み込まれます。
 
@@ -182,9 +182,9 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 コネクタを無効にするには：
 
 1. **Admin → Report Suites → Edit Settings → Adobe Brand Visibility**&#x200B;に移動します。
-1. 「**Adobe Brand Visibility Data Connectorのプロビジョニングを解除**」を選択します。
+1. Select **Adobe Brand Visibility Data Connector**&#x200B;のプロビジョニングを解除します。
 1. 表示されているAdobe Brand Visibility サイトが、接続を解除するサイトであることを確認します。
-1. 「**無効化**」を選択します。
+1. Select **無効**。
 1. 確認する警告を確認します。
 
 レポートを一時的に一時停止する場合は、コネクタを無効にしないでください。 無効化する前にレポートを一時停止するオプションについて詳しくは、Adobe アカウントチームにお問い合わせください。
@@ -221,7 +221,7 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
    1. 最近の日付範囲に対するリクエスト量の確認が表示されます。
    1. **URL**、**ユーザーエージェント**、**ステータス**、**リファラー**&#x200B;のディメンションが期待される値を返すことを確認します。
 
-   データを表示するのに必要な正確な時間は、[&#x200B; コネクタを有効にする](#enable-the-connector)で説明されているバックフィルと同期のスケジュールによって異なります。
+   データを表示するのに必要な正確な時間は、[ コネクタを有効にする](#enable-the-connector)で説明されているバックフィルと同期のスケジュールによって異なります。
 
 
 
@@ -237,8 +237,8 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 
 >[!MORELIKETHIS]
 >
->[ブランドの可視性/LLMO統合リファレンス](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/integrations/bv)
->[BYOCDN ログ転送リファレンス &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
+>[ブランドの可視性/LLMO統合リファレンス](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv)
+>[BYOCDN ログ転送リファレンス ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
 
 ## ドキュメントのメモの作成（公開用ではありません）
 
@@ -256,4 +256,4 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 
 ## アウトバウンド統合
 
-このガイドでは、Analytics レポートスイートにボットと自動ブランドの可視性トラフィックデータを追加するインバウンドエージェント統合のみを説明します。 公開された統合ドキュメントには、Analytics パフォーマンスデータをブランドの可視性製品内でブランドの可視性できるように設定する、アウトバウンドディレクションも記載されています。 その方向は、このガイドの範囲外です。 アウトバウンド統合について詳しくは、[ブランドの可視性ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/resources/adobe-analytics-integration)を参照してください。
+このガイドでは、Analytics レポートスイートにボットと自動ブランドの可視性トラフィックデータを追加するインバウンドエージェント統合のみを説明します。 公開された統合ドキュメントには、Analytics パフォーマンスデータをブランドの可視性製品内でブランドの可視性できるように設定する、アウトバウンドディレクションも記載されています。 その方向は、このガイドの範囲外です。 アウトバウンド統合について詳しくは、[ブランドの可視性ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/adobe-analytics-integration)を参照してください。
