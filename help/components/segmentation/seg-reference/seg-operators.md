@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 32%
+source-wordcount: '1387'
+ht-degree: 28%
 ---
 # セグメントの比較演算子
 
@@ -49,6 +49,18 @@ ht-degree: 32%
 
 * セグメントルール **[!UICONTROL ページ名]** **[!UICONTROL 一致]** `* product`は、上記のページ名と一致します。
 * ただし、ルール **[!UICONTROL ページ名]** **[!UICONTROL は]** `My \* product`と一致し、ページ名&#x200B;*マイ*&#x200B;製品*のみと一致します。
+
+## セグメント値のスペース {#spaces}
+
+{{release-limited-testing-section}}
+
+セグメントは、入力した値の一部としてスペースを扱います。 これには、値の先頭、中央、または末尾のスペースが含まれます。
+
+* **値の先頭または末尾のスペース**：値の先頭または末尾のスペースは、値が一致するものを変更します。 例えば、アプリ ID ディメンションに`MyApp 1.4.2`と`MyApp 2.21.0`の値が含まれており、すべてのバージョン 1 リリースを除外するとします。
+  * **[!UICONTROL アプリ ID]** **[!UICONTROL には]** ` 1.`が含まれていません（`1.`に続くスペース）。`MyApp 1.4.2`は除外されますが、`MyApp 2.21.0`は保持されます。
+  * **[!UICONTROL アプリ ID]** **[!UICONTROL には]** `1.`が含まれていません（スペースなし）。両方の値は除外されます。`2.21.0`にも`1.`が含まれているためです。
+* **単語間のスペース**: **[!UICONTROL contains]**&#x200B;演算子は、単語間のスペースを含む全体の値を評価します。 例えば、**[!UICONTROL ページ名]** **[!UICONTROL には]**&#x200B;が含まれ、*勤務時間*&#x200B;と一致しますが、*コメントを投稿*&#x200B;または&#x200B;*オフィスの場所*&#x200B;には一致しません。 `post office`複数の単語のいずれかを含む項目を一致させるには、**[!UICONTROL に]**&#x200B;のいずれかを含めるを使用します。
+* **スペースのみを含む値**: スペースのみで構成される値は、他の値と同様に評価されます。 例えば、**[!UICONTROL ページ名]** **[!UICONTROL には]**&#x200B;が含まれ、1つのスペースがスペースを含む任意のページ名と一致します。
 
 ## 標準演算子
 

@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 50ace1195dfca6da1b044f35c9d84c5638039d0e
+source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
 workflow-type: tm+mt
-source-wordcount: '1679'
-ht-degree: 29%
+source-wordcount: '2008'
+ht-degree: 24%
 ---
 # 最新のAdobe Analytics リリースノート（2026年10月～12月）
 
-**最終更新**: 2026年10月29日（PT）
+**最終更新**: 2026年12月11日（PT）
 
 これらのリリースノートは、2026年10月のリリース期間をカバーしています。 Adobe Analytics リリースは、[継続的な配信モデル](releases.md)に基づいて動作します。このモデルにより、機能のデプロイメントに対する、よりスケーラブルかつ段階的なアプローチが可能になります。 したがって、これらのリリースノートは月に数回更新されます。 リリースノートを定期的に確認してください。
 
@@ -59,6 +59,7 @@ ht-degree: 29%
 | **ビジュアライゼーションの簡潔な凡例ラベル**<br/> ビジュアライゼーションの凡例ラベルを短くできるようになりました。一目で見分けることができます。 [!UICONTROL 簡潔なラベル &#x200B;]設定では、すべてのラベルが共有する指標、セグメント、ディメンション項目、日付範囲名を削除することで、1つのラベルを他のラベルと区別する情報にインテリジェントに焦点を当てています。<p>簡潔なラベルを使用しない場合、すべての凡例ラベルは共有名を繰り返します。これにより、ホバーでのみ違いが表示される長いラベルが作成される場合があります。</p><p>簡潔なラベルはデフォルトでオフになっており、積み重ねバージョンを含むエリア、バー、コンボ、ドーナツ、ヒストグラム、水平バー、線、ベンのビジュアライゼーションで使用できます。</p><p>詳しくは、[簡潔ラベル &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels)を参照してください。</p> | | 2026年10月29日（PT） |
 | **コンポーネントとプロジェクトの説明を自動的に生成する** <br/> ディメンション、指標、計算指標、セグメント、日付範囲の説明を自動的に生成できるようになりました。 これにより、Workspace ユーザーは、特に大規模なコンポーネントライブラリを持つ組織で、使用するコンポーネントを理解できます。 <p>1つのコンポーネントに対して説明を生成したり、同時に多くのコンポーネントに対して説明を生成したりできます。 詳しくは、[説明の自動生成](/help/analyze/analysis-workspace/components/add-component-descriptions.md#automatically-generate-descriptions)を参照してください。</p><p>また、[&#x200B; プロジェクトを保存](/help/analyze/analysis-workspace/build-workspace-project/save-projects.md)するとき、または[&#x200B; プロジェクト情報と設定](/help/analyze/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings)からWorkspace プロジェクトの説明を生成することもできます。</p> | 2026年10月29日（PT） | 2026年11月18日（PT） |
 | Data Warehouse レポートの&#x200B;**分類データの機能強化**<br/>&#x200B;分類データがData Warehouse レポートでより正確になりました。 これらの改善により、Data Warehouse レポートに次の違いが見られる場合があります。<ul><li>**以前に分類値を見た空白の値**：分類値が分類セットから削除されると、Data Warehouseに空白が正しく表示されるようになりました。 以前は、削除された分類値が後のレポートに表示され続ける可能性がありました。</li><li>**より完全な分類値**：以前は、Data Warehouseに表示された分類値は、複数の異なる分類値の1つだけでした。 Data Warehouseに各値が表示されるようになりました。</li><li>**分類値は、Analysis Workspaceで異なる方法で表される場合があります（非一般的）**: Data Warehouseでは、関連付けられたすべての分類値を表示できますが、Analysis Workspaceでは1つの値を表示できます。 その結果、Data WarehouseとAnalysis Workspaceの間で分類値が異なる場合があります。</li></ul><p>詳しくは、[Data Warehouseの分類ディメンション &#x200B;](/help/export/data-warehouse/component-support.md#classifications)を参照してください。</p> | 2026年10月14日（PT） | 「Generative AI tool deployment - internal study |
+| **Data Warehouse セグメントのスペースの処理を改善**<br/> Analysis Workspaceとより密接に連携するために、Data Warehouseはセグメント値にスペースを保持するようになりました。 これには、値の先頭、中央、または末尾のスペースが含まれます。<p>以前、Data Warehouseは次のようにスペースを処理していました。</p><ul><li>セグメント値の先頭と末尾のスペースが削除されました。</li><li>単語の間のスペースは、「contains」演算子の区切り文字として扱われていたため、各単語は個別の値として評価されました。</li><li>スペースのみを含む値は、「contains」演算子では無視されました。</li></ul><p>この変更の結果、セグメントを使用する一部のData Warehouse レポートでは、異なる結果が返される場合があります。 セグメントでスペースを含む値を使用する場合は、これらのレポートが期待する結果を返すことを確認します。</p><p>詳しくは、「[&#x200B; セグメント値のスペース &#x200B;](/help/components/segmentation/seg-reference/seg-operators.md#spaces)」を参照してください。</p> | | 2027年1月4日（PT） |
 | **Adobe Brand Visibilityとの統合**<br/> Adobe Adobe Brand Visibilityを組織のAdobe Analyticsデータと連携させて、AIを活用した発見が、web サイトの実際のエンゲージメントとビジネスの成果にどのように結びつくのかを測定できます。<p>（ドキュメントのリンクは以下を参照。）</p> | | TBD <br/> （当初は2026年10月に計画） |
 | **CX Enterprise Coworker: Coworker ChatでのAdobe Analytics データの分析** <br/>Adobe CX Enterprise Coworker Chatでは、以前はAnalysis Workspaceでのみ可能だった高度なデータ分析を実行できるようになりました。 Coworker Chatは、Adobe Adobe Analyticsレポートスイートのデータにアクセスし、そのデータを検索して、自然言語プロンプトへの回答を得ることができます。<p>詳しくは、Adobe CX Enterprise Coworker ドキュメントの「[同僚チャットでデータを分析](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/analytics-overview)」を参照してください。</p> | 2026年10月2日（PT） | 2026年10月29日（PT）<p>（当初は2026年9月25日に予定）</p> |
 | **CX Enterprise Coworker: Adobe Analytics データの根本原因の分析**<br/> Coworker Chatでは、指標が変更されたことをレポートするだけでなく、Adobe Analytics レポートスイートで指標が変更された理由を調査できるようになりました。 「火曜日に売上が急増した理由」など、既知の期間における既知の指標の変化について質問すると、同僚のチャットは、変化に貢献したディメンションとセグメントを明らかにします。<p>詳しくは、Adobe CX Enterprise Coworker ドキュメントの[&#x200B; ビジネスパフォーマンスの概要](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance)を参照してください。</p> | 2026年10月13日（PT） | 2026年10月29日（PT） |
@@ -67,18 +68,20 @@ ht-degree: 29%
 
 ### Adobe Analytics の修正点
 
-**Activity Map**:AN-494609、AN-493182
-**Analysis Workspace**: AN-495340、AN-494789、AN-493307、AN-468900
-**分類**: AN-498043, AN-496619, AN-496468, AN-496217, AN-496133, AN-495567, AN-494651, AN-494345, AN-494312, AN-494261, AN-493645, AN-493507, AN-493336, AN-492869, AN-492812, AN-492751, AN-492750, AN-492741, AN-491032, AN-490802, AN-490796 467849, AN-
-**データフィードとData Warehouse**:AN-494937、AN-493065、AN-489796、AN-479109
-**移行**: AN-489850、AN-468014
-**書き出し**: AN-494337、AN-486563
-**Report Builder**: AN-496602、AN-494224、AN-493737、AN-493508、AN-493505、AN-492806、AN-468981、AN-454376
-**レポート**:AN-493637、AN-461260
-**レポートスイート**: AN-496773、AN-495227、AN-494981、AN-494372、AN-494370、AN-493629
-**スケジュール済みレポート**: AN-491103
-**セグメント化**：
-**その他**: AN-496398、AN-494453、AN-492494
+<!--This is currently through Dec 11 @3:24pm-->
+
+**Activity Map**: AN-510096、AN-503091、AN-496222、AN-493863、AN-494351
+**Analysis Workspace**: AN-512027, AN-506723, AN-509075, AN-509084, AN-506166, AN-503554, AN-504059, AN-504714, AN-503131, AN-503120, AN-497754, AN-496202, AN-496176, AN-499785, AN-492837, AN-493675, AN-514215, AN-514246, AN-514354, AN-468343, AN-454991 468242 467910 510057, AN – 動詞，AN – 動詞
+**分類**: AN-512607, AN-506741, AN-508162, AN-507906, AN-507909, AN-508517, AN-506222, AN-500535, AN-504169, AN-504585, AN-503092, AN-502917, AN-501788, AN-501783, AN-503575, AN-503860, AN-503165, AN-500962, AN-498807, AN-496198, AN-495622, AN-495205 495819 495341 499745 496967 490948 493498 498821 498768 498556 510527 509709 506799 512661 498926 496836 467069 466014 493538 406222 349920 510479 514768 504243 512641 514649 496741 406130, AN-, AN-O AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-, AN-⌥, AN-, AN-, AN-⌥, AN-⌥, AN-⌥, AN-⌥, AN-, AN-⌥, AN-, AN-⌥, AN-⌥, AN-⌥, AN-
+**データフィードとData Warehouse**: AN-518742, AN-512188, AN-509486, AN-506156, AN-507875, AN-508572, AN-503189, AN-504152, AN-504273, AN-494765, AN-511676, AN-514109, AN-510039, AN-517925, AN-514104, AN-514133, AN-435001, AN-438439, AN-441914, AN-512233, AN-504171 502897 503551, AN-, AN-
+**移行**: AN-504339、AN-505417
+**書き出し**: AN-505906、AN-502102、AN-497063
+**Report Builder**: AN-507040、AN-503623、AN-498671、AN-496203、AN-495591、AN-499565、AN-499494、AN-502100、AN-513348、AN-452887、AN-441864、AN-377504
+**レポート**: AN-497784、AN-502251、AN-498998、AN-493268、AN-494748、AN-451383、AN-519210
+**レポートスイート**: AN-512625、AN-506697、AN-495181、AN-499750、AN-510645、AN-502121、AN-466966
+**スケジュール済みレポート**: AN-512029、AN-498635、AN-494373、AN-493900
+**セグメント化**: AN-501768、AN-504667、AN-510436、AN-510285、AN-513289、AN-458284、AN-463078
+**その他**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
 
 ### 提供終了（EOL）に関する注意事項 {#eol}
 
