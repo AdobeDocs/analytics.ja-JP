@@ -24,11 +24,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 399
+source-wordcount: '399'
 ht-degree: 8%
-
 ---
-
 # ユースケース - 訪問者 ID の抽出
 
 Data Warehouseには、訪問者IDのリストを抽出できる機能が用意されています。 これらのIDはCookie IDではなく、コンバージョン変数のひとつに取り込むIDです。 この情報を取得する方法は他にもありますが、次の例はData Warehouse リクエストを生成するためのショートカットです。

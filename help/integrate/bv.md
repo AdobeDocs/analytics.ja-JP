@@ -156,16 +156,16 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 
 1. Adobe Analyticsにログインします。
 1. **[!UICONTROL 管理者]** > **[!UICONTROL レポートスイート]**&#x200B;に移動します。
-1. 接続するレポートスイートを選択します。
-1. **[!UICONTROL 設定を編集]**&#x200B;を選択します。
+1. 連携するレポートスイートをSelectします。
+1. Select **[!UICONTROL 設定を編集]**。
 1. コンテキストメニューから、**[!UICONTROL Adobe Brand Visibility]**&#x200B;を選択します。
 
 コネクタをプロビジョニングするには：
 
-1. 「**Adobe Brand Visibility Data Connectorのプロビジョニング**」を選択します。
+1. Select **Adobe Brand Visibility Data Connectorのプロビジョニング**。
 1. このレポートスイートに追加されるディメンションと指標を確認します（[仕組み](#how-it-works)に記載）。
-1. 「**Adobe Brand Visibility サイトを選択**」で、このレポートスイートに接続するサイトを選択します。 接続すると、サイトの概要データは1時間ごとにこのレポートスイートに同期されます。
-1. 「**有効にする**」を選択します。
+1. **Select Adobe Brand Visibility サイト**&#x200B;で、このレポートスイートに接続するサイトを選択します。 接続すると、サイトの概要データは1時間ごとにこのレポートスイートに同期されます。
+1. Select **有効**。
 
    有効にすると、これらの変数をこのレポートスイートから削除することはできません。 コネクタを有効にすると、90日間のバックフィルが開始され、過去90日間のAdobe Brand Visibility データがこのレポートスイートに読み込まれます。
 
@@ -182,9 +182,9 @@ CJA インバウンド統合は、より広範なCDN リクエスト概要デー
 コネクタを無効にするには：
 
 1. **Admin → Report Suites → Edit Settings → Adobe Brand Visibility**&#x200B;に移動します。
-1. 「**Adobe Brand Visibility Data Connectorのプロビジョニングを解除**」を選択します。
+1. Select **Adobe Brand Visibility Data Connector**&#x200B;のプロビジョニングを解除します。
 1. 表示されているAdobe Brand Visibility サイトが、接続を解除するサイトであることを確認します。
-1. 「**無効化**」を選択します。
+1. Select **無効**。
 1. 確認する警告を確認します。
 
 レポートを一時的に一時停止する場合は、コネクタを無効にしないでください。 無効化する前にレポートを一時停止するオプションについて詳しくは、Adobe アカウントチームにお問い合わせください。

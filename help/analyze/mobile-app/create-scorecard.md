@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2614
+source-wordcount: '2614'
 ht-degree: 97%
-
 ---
-
 # モバイルスコアカードの作成 {#create-a-mobile-scorecard}
 
 >[!CONTEXTUALHELP]
@@ -56,7 +54,7 @@ Adobe Analytics のスコアカードでは、次のように、エグゼクテ�
 
 ![スコアカードの例](assets/intro_scorecard.png)
 
-このスコアカードのキュレーターは、スコアカードビルダーを使用して、エグゼクティブコンシューマーのスコアカードに表示するタイルを設定できます。 また、タイルをタップした後に詳細ビューや分類を調整する方法も設定できます。 スコアカードビルダーインターフェイスを次に示します。
+このスコアカードのキュレーターは、スコアカードビルダーを使用して、エグゼクティブ消費者のスコアカードに表示するタイルを設定できます。 また、タイルをタップした後に詳細ビューや分類を調整する方法も設定できます。 スコアカードビルダーインターフェイスを次に示します。
 
 ![スコアカードビルダー](assets/scorecard_builder.png)
 

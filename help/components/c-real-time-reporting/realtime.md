@@ -55,7 +55,7 @@ ht-degree: 19%
 
 1. ページの左側の&#x200B;**[!UICONTROL テンプレート]**&#x200B;で、[!UICONTROL **Adobe テンプレート**]&#x200B;を選択します。
 
-1. [!UICONTROL **エンゲージメント**] > **[!UICONTROL リアルタイム]**&#x200B;を選択します。
+1. Select [!UICONTROL **エンゲージメント**] > **[!UICONTROL リアルタイム]**。
 
 ## リアルタイムのレポートについて
 

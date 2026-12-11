@@ -22,18 +22,16 @@ topic_v2:
     internal-label: Administration
 source-git-commit: c2ae876122715b4fa6367326dc23479dd9648021
 workflow-type: tm+mt
-source-wordcount: 405
+source-wordcount: '405'
 ht-degree: 75%
-
 ---
-
 # Analytics ユーザーアカウントの Adobe ID への移行
 
 従来の Analytics ユーザー管理システムから Admin Console へユーザーを移行します。
 
 >[!NOTE]
 >
->CX Enterpriseにログインしていない管理者がユーザーID移行ツールにアクセスしようとすると、CX Enterprise ログインページにリダイレクトされます。
+>CX Enterpriseにログインしていない管理者がUser ID Migration Toolにアクセスしようとすると、CX Enterprise ログインページにリダイレクトされます。
 
 1. **[!UICONTROL Analytics]**／**[!UICONTROL 管理者]**／**[!UICONTROL ユーザー ID の移行]**&#x200B;に移動します。
 
@@ -57,7 +55,7 @@ ht-degree: 75%
    </tr> 
    <tr> 
       <td colname="col1"> <p>無効なレガシーログイン </p> </td> 
-      <td colname="col2"> <p>会社IDを使用した従来のログインは無効になっています。 Adobe IDまたはEnterprise IDからCX Enterpriseにアクセスできるようになりました。 すべてのユーザーがこのフェーズに達すると、移行が完了します。 </p> <p>移行時には、従来のログインは無効になります。 ユーザーは <span class="filepath"> experiencecloud.adobe.com</span> にリダイレクトされ、Adobe IDまたは Enterprise ID を使用してログインする必要があります。 </p> </td> 
+      <td colname="col2"> <p>会社IDを使用した従来のログインは無効になっています。 Adobe IDまたはEnterprise IDを使用して、CX Enterpriseにアクセスできるようになりました。 すべてのユーザーがこのフェーズに達すると、移行が完了します。 </p> <p>移行時には、従来のログインは無効になります。 ユーザーは <span class="filepath"> experiencecloud.adobe.com</span> にリダイレクトされ、Adobe IDまたは Enterprise ID を使用してログインする必要があります。 </p> </td> 
    </tr> 
    </tbody> 
    </table>
@@ -76,11 +74,11 @@ ht-degree: 75%
 <tbody> 
 <tr> 
    <td colname="col1"> <p>ドメイン </p> </td> 
-   <td colname="col2"> <p>ドメインは、現在のAnalytics ユーザーベースのメール IDに固有です。 1 つのドメインを複数の組織がクレームすることはできません。また、ドメインをクレームできるのはシステム管理者のみです。 詳しくは、<a href="https://helpx.adobe.com/jp/enterprise/help/request-access-to-claimed-domain.html">クレームされたドメインへのアクセスを要求する</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>ドメインは、現在のAnalytics ユーザーベースのメール IDに固有です。 複数の組織が 1 つのドメインの所有権を申請することはできません。また、ドメインの所有権を申請できるのはシステム管理者のみです。 詳しくは、<a href="https://helpx.adobe.com/jp/enterprise/help/request-access-to-claimed-domain.html">所有権を申請したドメインへのアクセスをリクエストする</a>を参照してください。 </p> </td> 
 </tr> 
 <tr> 
-   <td colname="col1"> <p>申請されたドメイン </p> </td> 
-   <td colname="col2"> <p>ユーザーを Enterprise または Federated ID として移行する場合はシステム管理者であり、かつ、ユーザーを移行する前に Adobe Admin Console から利用可能なドメインを申請する必要があります。 詳しくは<a href="https://helpx.adobe.com/jp/enterprise/help/identity.html">こちら</a>。 </p> <p>Enterprise またはr Federated ID のドメインを申請する場合は、この手順をスキップして、ユーザーを Adobe ID として移行します。 ID タイプについて詳しくは、<a href="https://helpx.adobe.com/jp/enterprise/help/identity.html">こちら</a>を参照してください。 </p> </td> 
+   <td colname="col1"> <p>所有権を申請したドメイン </p> </td> 
+   <td colname="col2"> <p>ユーザーを Enterprise または Federated ID として移行する場合はシステム管理者であり、かつ、ユーザーを移行する前に Adobe Admin Console から利用可能なドメインの所有権を申請する必要があります。 詳しくは<a href="https://helpx.adobe.com/jp/enterprise/help/identity.html">こちら</a>。 </p> <p>Enterprise または Federated ID 用のドメインの所有権を申請しない場合は、この手順をスキップして、ユーザーを Adobe ID として移行します。 ID タイプについて詳しくは、<a href="https://helpx.adobe.com/jp/enterprise/help/identity.html">こちら</a>を参照してください。 </p> </td> 
 </tr> 
 </tbody> 
 </table>

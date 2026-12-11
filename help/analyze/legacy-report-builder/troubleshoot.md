@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: 33bb8dc51fa1e0365fbf2b4ef10fd0f044f5e368
 workflow-type: tm+mt
-source-wordcount: 1471
+source-wordcount: '1471'
 ht-degree: 37%
-
 ---
-
 # Report Builder のトラブルシューティングとベストプラクティス
 
 {{legacy-arb}}
@@ -115,6 +113,6 @@ Report Builder では、レポートスイートからデータリクエスト�
 
 トラブルシューティング目的でリクエストをログに記録するには、従来のReport Builder アドインで次の操作を行います。
 
-1. **[!UICONTROL オプション]**&#x200B;を選択
-1. 「**[!UICONTROL Report Builder リクエストをローカルファイルに記録する（トラブルシューティング用）]**&#x200B;を選択します。<br/> リクエストは、**[!UICONTROL ドキュメント]** フォルダー内の&#x200B;**[!UICONTROL ReportBuilderLogs]** ディレクトリのローカル日付スタンプ付きファイルに保存されます。
+1. Select **[!UICONTROL オプション]**
+1. Select **[!UICONTROL Report Builder リクエストをローカルファイルに記録します（トラブルシューティング用）]**。<br/> リクエストは、**[!UICONTROL Documents]** フォルダー内の&#x200B;**[!UICONTROL ReportBuilderLogs]** ディレクトリのローカル日付スタンプ付きファイルに保存されます。
 

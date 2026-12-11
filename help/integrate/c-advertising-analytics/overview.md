@@ -43,11 +43,9 @@ topic_v2:
     internal-label: Optimization
 source-git-commit: 7d733a6375f6c6009563bc53f5a3ff090dbc48ed
 workflow-type: tm+mt
-source-wordcount: 1132
+source-wordcount: '1132'
 ht-degree: 9%
-
 ---
-
 # Advertising Analytics
 
 Advertising Analyticsでは、Adobe Analytics内で、Google AdsとMicrosoft Advertisingの有料検索データを並べて表示できます。 以前は、Google AdsまたはMicrosoft Advertisingのデータは、Adobe Advertisingまたは各広告インターフェイスで表示する必要がありました。 AMO ID インスタンス（クリックインスタンス）だけでなく、検索エンジンからインプレッション、クリック、コストのデータを直接取得できるようになりました。

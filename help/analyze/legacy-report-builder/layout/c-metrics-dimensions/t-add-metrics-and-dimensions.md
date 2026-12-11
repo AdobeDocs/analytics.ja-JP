@@ -23,16 +23,14 @@ role_v2:
     internal-label: Admin
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 585
+source-wordcount: '580'
 ht-degree: 7%
-
 ---
-
 # 指標およびディメンションの追加
 
 {{legacy-arb}}
 
-リクエストに指標およびディメンションを追加する手順です。
+リクエストに指標とディメンションを追加する手順です。
 
 1. [!UICONTROL &#x200B; リクエストウィザード：ステップ 1] フォームを使用して[&#x200B; データリクエストを作成](/help/analyze/legacy-report-builder/data-requests/data-requests.md)し、**[!UICONTROL 次へ]**&#x200B;をクリックします。
 1. [!UICONTROL &#x200B; リクエストウィザード：ステップ 2] フォームで、指標をダブルクリックするか、目的の位置にドラッグします。
@@ -64,11 +62,11 @@ ht-degree: 7%
 * 「Dimension」タブをクリックしてから、「指標」タブに戻ります。
 * 他のサブフォーム（モーダルまたはモデルなし）を呼び出すと、終了時にリクエストウィザードに戻ります。ステップ 2. 例えば、次のフォームがあります
 
-   * Dimension Filter Forms
-   * 日付範囲の書式設定Forms
-   * 書式オプションフォーム
-   * テキストフォームの前置と後置
-   * 出力範囲の場所フォーム
+  * Dimension Filter Forms
+  * 日付範囲の書式設定Forms
+  * 書式オプションフォーム
+  * テキストフォームの前置と後置
+  * 出力範囲の場所フォーム
 
 ## リクエストを指標でソート
 

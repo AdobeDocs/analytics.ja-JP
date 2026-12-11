@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 251
+source-wordcount: '251'
 ht-degree: 33%
-
 ---
-
 # Data Warehouse リクエストのレポートの作成
 
 Data Warehouse リクエストを作成する際には、様々な設定オプションを使用できます。 次の情報では、リクエストのレポートを作成する方法について説明します。

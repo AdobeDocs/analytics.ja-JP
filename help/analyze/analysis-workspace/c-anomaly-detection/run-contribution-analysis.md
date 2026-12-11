@@ -54,7 +54,7 @@ ht-degree: 9%
    1. 行のビジュアライゼーションで、1日当たりの精度を持つフリーフォームテーブルに基づいて、異常データポイントを選択します。 ポップアップから、**[!UICONTROL 分析]**&#x200B;を選択します。
    1. 1日当たりの詳細を含むフリーフォームテーブルで、任意の行のコンテキストメニューから「**[!UICONTROL 貢献度分析を実行]**」を選択します。 異常が表示されない行に対して分析を実行することもできます。
    1. 毎日の粒度を持つフリーフォームテーブルで、異常を示す行に：
-      1. インジケーター◥を選択します。
+      1. インジケーター◥をSelectします。
       1. ![&#x200B; アラート &#x200B;](/help/assets/icons/Alert.svg) **[!UICONTROL 異常値が検出されました]** ダイアログから、「**[!UICONTROL 貢献度分析を開く]**」を選択します。
 
 
@@ -63,7 +63,7 @@ ht-degree: 9%
 
    ![貢献度分析からディメンションを除外](assets/excluding-dimensions.png)
 
-1. 「**[!UICONTROL 貢献度分析を実行]**」を選択します。
+1. Select **[!UICONTROL 貢献度分析を実行]**。
 
 1. 貢献度分析が処理されるまでお待ちください。 レポートスイートのサイズやディメンションの数によっては、処理に膨大な時間がかかることがあります。 貢献度分析では、ディメンションごとに上位5万件の項目について分析を実行します。 残りの[貢献度分析トークン &#x200B;](anomaly-detection.md#contribution-analysis-tokens)の数についても通知されます。
 
@@ -77,7 +77,7 @@ ht-degree: 9%
    * 月別トレンドの[行](/help/analyze/analysis-workspace/visualizations/line.md) ビジュアライゼーション。
    * この異常値に貢献する上位アイテムを表示する&#x200B;**[!UICONTROL 上位アイテム]** [&#x200B; フリーフォームテーブル &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md)は、[貢献度スコア &#x200B;](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis)でソートされています。 追加の列には、問題の指標と、コンテキストを提供する&#x200B;**[!UICONTROL ユニーク訪問者]**&#x200B;指標が表示されます。
 
-   * **[!UICONTROL 生成セグメント （上位アイテムクラスター）]** [&#x200B; フリーフォームテーブル &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md)は、貢献度スコア、異常値の発生、異常指標に貢献する全体的な割合に基づいて、上位アイテムの関連付けを識別します。 この関連付けは、オーディエンスセグメント（貢献度セグメント 1、貢献度セグメント 2など）としてキャプチャされます。 「![情報](/help/assets/icons/Info.svg)」を選択して、セグメントが構成されている上位アイテムを含むセグメントの定義を表示します。
+   * **[!UICONTROL 生成セグメント （上位アイテムクラスター）]** [&#x200B; フリーフォームテーブル &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md)は、貢献度スコア、異常値の発生、異常指標に貢献する全体的な割合に基づいて、上位アイテムの関連付けを識別します。 この関連付けは、オーディエンスセグメント（貢献度セグメント 1、貢献度セグメント 2など）としてキャプチャされます。 Select ![情報](/help/assets/icons/Info.svg)を使用して、セグメントが構成されている上位アイテムを含む、セグメントの定義を表示します。
 
 
 1. 貢献度分析はAnalysis Workspaceの一部となったため、フリーフォームのテーブルコンテキストメニューから様々な機能を利用して、分析をさらに有意義なものにすることができます。
@@ -101,9 +101,9 @@ ht-degree: 9%
 
 * 不要なディメンションを&#x200B;**[!UICONTROL 除外ディメンション]** パネルにドラッグし、**[!UICONTROL デフォルトとして設定]**&#x200B;をクリックしてリストを保存します。
 
-* **[!UICONTROL すべてをクリア]**&#x200B;を選択して、最初からやり直します。
+* Select **[!UICONTROL すべてを消去]**&#x200B;して最初からやり直してください。
 
-* 「![&#x200B; ディメンション &#x200B;](/help/assets/icons/Dimensions.svg)」を選択してコンテキストメニューを表示し、![CrossSize400](/help/assets/icons/CrossSize400.svg)を使用して、選択した除外ディメンションをリストから削除します。
+* Select ![&#x200B; ディメンション &#x200B;](/help/assets/icons/Dimensions.svg)でコンテキストメニューを表示し、![CrossSize400](/help/assets/icons/CrossSize400.svg)を使用して、選択した除外ディメンションをリストから削除します。
 
   ![](assets/excluded-dimensions-list.png)
 

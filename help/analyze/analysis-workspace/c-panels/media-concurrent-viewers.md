@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 1268
+source-wordcount: '1268'
 ht-degree: 87%
-
 ---
-
 # メディア同時視聴者数パネル {#media-concurrent-viewers-panel}
 
 <!-- markdownlint-disable MD034 -->
