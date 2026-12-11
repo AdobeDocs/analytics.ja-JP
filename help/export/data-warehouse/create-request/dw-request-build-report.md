@@ -34,7 +34,7 @@ Data Warehouse リクエストのレポートを作成するには：
 
 1. 新規Data Warehouse リクエストページで、「[!UICONTROL **レポートを作成**]」タブを選択します。
 
-   ![ レポート タブを作成](assets/build-report.png)
+   ![&#x200B; レポート タブを作成](assets/build-report.png)
 
 1. 左上隅で、Data Warehouse レポートの作成時に使用するレポートスイートを選択します。
 
@@ -44,7 +44,7 @@ Data Warehouse リクエストのレポートを作成するには：
 
 1. セグメント、指標、ディメンションをビルダーにドラッグします。 作成したレポートによって、Data Warehouse リクエストに含まれるデータが決まります。
 
-   リクエストで使用可能なディメンションと指標については、[Data Warehouseでのコンポーネントサポート ](/help/export/data-warehouse/component-support.md)を参照してください。
+   リクエストで使用可能なディメンションと指標については、[Data Warehouseでのコンポーネントサポート &#x200B;](/help/export/data-warehouse/component-support.md)を参照してください。
 
 1. 引き続き、[!UICONTROL **レポートの宛先**] タブでData Warehouse リクエストの設定を行います。 詳しくは、[Data Warehouse リクエストに対するレポートの宛先の設定](/help/export/data-warehouse/create-request/dw-request-report-destinations.md)を参照してください。
 

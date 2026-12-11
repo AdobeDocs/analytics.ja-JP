@@ -50,7 +50,7 @@ ht-degree: 9%
 
 Advertising Analyticsでは、Adobe Analytics内で、Google AdsとMicrosoft Advertisingの有料検索データを並べて表示できます。 以前は、Google AdsまたはMicrosoft Advertisingのデータは、Adobe Advertisingまたは各広告インターフェイスで表示する必要がありました。 AMO ID インスタンス（クリックインスタンス）だけでなく、検索エンジンからインプレッション、クリック、コストのデータを直接取得できるようになりました。
 
-Adobe Analyticsを使用して、それらの検索エンジンから収集したデータを統合し、Analysis Workspaceの機能を活用して分析できます。 Workspaceの新しい[有料検索パフォーマンス ](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-report-ad-data-an.md) テンプレートがこの分析を容易にします。
+Adobe Analyticsを使用して、それらの検索エンジンから収集したデータを統合し、Analysis Workspaceの機能を活用して分析できます。 Workspaceの新しい[有料検索パフォーマンス &#x200B;](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-report-ad-data-an.md) テンプレートがこの分析を容易にします。
 
 ![](assets/aa_aw.png)
 
@@ -64,7 +64,7 @@ Adobe Analyticsを使用して、それらの検索エンジンから収集し�
 
 * Advertising Analyticsは、Adobe Analytics [Select](https://www.adobe.com/jp/data-analytics-cloud/analytics/select.html)、[Prime](https://www.adobe.com/jp/data-analytics-cloud/analytics/prime.html)、および[Ultimate](https://www.adobe.com/jp/data-analytics-cloud/analytics/ultimate.html) SKUでのみ使用できます。
 * この機能は、Adobe Advertisingを使用していないお客様が使用できます。
-* Advertising Analyticsへのアクセス権を持つAdobe Analytics管理者であるか、Advertising Analyticsへのアクセス権が[付与された製品プロファイル ](/help/integrate/c-advertising-analytics/overview.md#permissions)に属している必要があります。
+* Advertising Analyticsへのアクセス権を持つAdobe Analytics管理者であるか、Advertising Analyticsへのアクセス権が[付与された製品プロファイル &#x200B;](/help/integrate/c-advertising-analytics/overview.md#permissions)に属している必要があります。
 * Google AdsまたはMicrosoft Advertisingの検索データを表示するレポートスイートの場合は、[Advertising Analytics](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-provision-rs.md)のレポートスイートを有効にする必要があります（**[!UICONTROL 管理者]** > **[!UICONTROL 設定を編集]** > **[!UICONTROL Advertising Analytics設定]**）。
 * Google アカウント IDやパスワードなど、Adobe Analyticsと統合する検索アカウントに対する編集権限を持つユーザーのログイン資格情報が必要です。
 * Microsoft Advertisingの場合は、[[!UICONTROL Account ID]および[!UICONTROL Manager Account ID]](c-adanalytics-workflow/aa-locate-account-id.md)も必要です。
