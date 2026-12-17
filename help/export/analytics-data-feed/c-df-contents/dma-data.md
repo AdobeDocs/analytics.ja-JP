@@ -63,7 +63,7 @@ Nielsenは、データフィードに関する指定市場地域（DMA）デー�
 
 ### 手順3:AdobeでNielsen ライセンスを確認する
 
-Nielsenとの契約が完了したら、[&#x200B; カスタマーケアにお問い合わせください](https://experienceleague.adobe.com/?support-solution=Analytics#support)。 次に、Adobeを使用して、組織のDMA データを有効にします。
+Nielsenとの契約が完了したら、[&#x200B; カスタマーケアにお問い合わせください](https://experienceleague.adobe.com/ja?support-solution=Analytics#support)。 次に、Adobeを使用して、組織のDMA データを有効にします。
 
 DMA データを有効にすると、新しく配信されたデータフィードファイルに`geo_dma`列と`m_geo_dma`列が引き続き入力されます。
 
