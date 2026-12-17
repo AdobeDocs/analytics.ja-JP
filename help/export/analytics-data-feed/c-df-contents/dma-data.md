@@ -28,7 +28,7 @@ Nielsenは、データフィードに関する指定市場地域（DMA）デー�
 
 >[!IMPORTANT]
 >
->既存のデータパイプラインの変更には、計画が必要な場合があります。 DMA データに対するダウンストリームの依存関係を検証し、必要に応じて、2027年3月31日（PT）までにNielsenのライセンスプロセスを完了して、データの混乱を回避します。 [ データフィードでDMA データを受信し続ける](#keep-receiving-dma-data)を参照してください。
+>既存のデータパイプラインの変更には、計画が必要な場合があります。 DMA データに対するダウンストリームの依存関係を検証し、必要に応じて、2027年3月31日（PT）までにNielsenのライセンスプロセスを完了して、データの混乱を回避します。 [&#x200B; データフィードでDMA データを受信し続ける](#keep-receiving-dma-data)を参照してください。
 
 ## 現状 {#changing}
 
@@ -63,7 +63,7 @@ Nielsenは、データフィードに関する指定市場地域（DMA）デー�
 
 ### 手順3:AdobeでNielsen ライセンスを確認する
 
-Nielsenとの契約が完了したら、[ カスタマーケアにお問い合わせください](https://experienceleague.adobe.com/?support-solution=Analytics#support)。 次に、Adobeを使用して、組織のDMA データを有効にします。
+Nielsenとの契約が完了したら、[&#x200B; カスタマーケアにお問い合わせください](https://experienceleague.adobe.com/?support-solution=Analytics#support)。 次に、Adobeを使用して、組織のDMA データを有効にします。
 
 DMA データを有効にすると、新しく配信されたデータフィードファイルに`geo_dma`列と`m_geo_dma`列が引き続き入力されます。
 
