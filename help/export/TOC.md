@@ -4,13 +4,11 @@ audience: end-user
 user-guide-title: Analytics 書き出しガイド
 breadcrumb-title: 書き出しガイド
 user-guide-description: データフィードとデータウェアハウスを使用してデータの出力を取得する方法について説明します。
-source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
+source-git-commit: 72093fe6b4d3fb12e5fcfe689f6dc3011bf5087b
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '273'
 ht-degree: 94%
-
 ---
-
 
 # Adobe Analytics 書き出しガイド {#export}
 
@@ -30,6 +28,7 @@ ht-degree: 94%
     + [マーチャンダイジング eVar 参照](analytics-data-feed/c-df-contents/merchandising-evar-lookup.md)
     + [特殊文字](analytics-data-feed/c-df-contents/datafeeds-spec-chars.md)
     + [後期ヒット](analytics-data-feed/c-df-contents/late-arriving-hits.md)
+    + [DMA データ](analytics-data-feed/c-df-contents/dma-data.md)
   + [データフィードに関する FAQ](analytics-data-feed/df-faq.md)
   + [データフィードのベストプラクティス](analytics-data-feed/data-feeds-best-practices.md)
   + [データフィードのトラブルシューティング](analytics-data-feed/troubleshooting.md)
