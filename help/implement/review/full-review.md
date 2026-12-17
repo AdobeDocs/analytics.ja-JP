@@ -45,7 +45,7 @@ ht-degree: 70%
 
 ## &#x200B;1. 導入がビジネスニーズに完全に対応していることを確認してください
 
-ビジネスオーナーやアナリストと会い、変化するビジネスニーズを確認します。 お客様の実装で現在満たされていないニーズや測定の機会については、KPI や測定計画を更新する方法を見つけ出してください。 [BRD と SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document) に変更を記録してください。
+ビジネスオーナーやアナリストと会い、変化するビジネスニーズを確認します。 お客様の実装で現在満たされていないニーズや測定の機会については、KPI や測定計画を更新する方法を見つけ出してください。 [BRD と SDR](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document) に変更を記録してください。
 
 ## &#x200B;2. 指標と変数が依然として適切に機能していることを確認し
 

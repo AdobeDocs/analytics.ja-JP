@@ -52,7 +52,7 @@ ht-degree: 53%
 * ダッシュボードを作成して、これらの重要な指標と変数の時間別トレンドビューを表示します（または、各指標に[&#x200B; アラート &#x200B;](/help/components/alerts/alerts-overview.md)を設定します）。 そして、1日か2日監視して、期待するデータが得られており、データが正しいことを確認します。 変曲点を探します。 重要な問題を直ちに修正できるよう備えてください。 不一致が見つかった場合は、データレイヤー、タグマネージャーのルール、処理ルールを調べて理由を見つけます。
 * [Analytics ヘルスダッシュボード](https://adobe.ly/aahealth)を再実行して、KPI 指標および変数の幅広いトレンドを監視します。
 
-*指標と変数が正しく機能していることを確認する方法について詳しくは、Adobe Analytics チャンピオンの Sarah Owen による[これらのヒント](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134)を参照してください。*
+*指標と変数が正しく機能していることを確認する方法について詳しくは、Adobe Analytics チャンピオンの Sarah Owen による[これらのヒント](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=ja)を参照してください。*
 
 ## &#x200B;3. サイトの更新されたセクションからのデータを徹底的に調べます
 
@@ -62,7 +62,7 @@ ht-degree: 53%
 
 指標または変数を最近追加または変更した場合は、ビジネス要件ドキュメント（BRD）およびソリューションデザインリファレンス（SDR）を更新する必要があります。
 
-実装に関するドキュメントがない場合は、変数のリストを書き出し、[このテンプレート &#x200B;](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document)を使用してBRDまたはSDRを作成します。
+実装に関するドキュメントがない場合は、変数のリストを書き出し、[このテンプレート &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document)を使用してBRDまたはSDRを作成します。
 
 ## &#x200B;5. データ品質にギャップがある場合は、すぐに対処してください
 
