@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # 重点レビュー（各 Web サイトリリース後）
 
@@ -43,16 +43,16 @@ ht-degree: 62%
 
 ## &#x200B;1. 上位5つのKPIから始める
 
-上位 5 件の主要業績評価指標（KPI）を把握することで、調査が必要な関連指標と関連ディメンションを判断するのに役立ちます。 過去6か月間にKPIを更新していない場合、またはビジネスでまだKPIを作成していない場合は、[次の手順](/help/implement/review/define-kpis.md)に従ってください。
+上位5つの重要業績評価指標（KPI）を把握することで、確認する必要のある関連指標とディメンションを決定できます。 過去6か月間にKPIを更新していない場合、またはビジネスでまだKPIを作成していない場合は、[次の手順](/help/implement/review/define-kpis.md)に従ってください。
 
 ## &#x200B;2. KPI指標と変数が引き続き適切に機能することを確認します
 
 時間をかけてコードを更新すると、意図しない影響が生じる可能性があります。 [上位 5 件の KPI](/help/implement/review/define-kpis.md) に関連付けられているすべての指標とディメンションが、引き続き正しく機能していることを確認する必要があります。 これは、web サイトのリリース直後に行うのが理想的です。過去数か月に行っていない場合は、*今すぐ*&#x200B;実行してください。 次に手順を示します。
 
-* ダッシュボードを作成して、これらの重要な指標と変数の時間別トレンドビューを表示します（または、各指標に[&#x200B; アラート &#x200B;](/help/components/alerts/alerts-overview.md)を設定します）。 そして、1日か2日監視して、期待するデータが得られていることを確認し、データが正しいことを確認します。 変曲点を探します。 重要な問題を直ちに修正できるよう備えてください。 不一致が見つかった場合は、データレイヤー、タグマネージャーのルール、処理ルールを調べて理由を見つけます。
-* [Analytics ヘルスダッシュボード](https://express.adobe.com/page/tnNQGNlfzta3b/)を再実行して、KPI 指標および変数の幅広いトレンドを監視します。
+* ダッシュボードを作成して、これらの重要な指標と変数の時間別トレンドビューを表示します（または、各指標に[&#x200B; アラート &#x200B;](/help/components/alerts/alerts-overview.md)を設定します）。 そして、1日か2日監視して、期待するデータが得られており、データが正しいことを確認します。 変曲点を探します。 重要な問題を直ちに修正できるよう備えてください。 不一致が見つかった場合は、データレイヤー、タグマネージャーのルール、処理ルールを調べて理由を見つけます。
+* [Analytics ヘルスダッシュボード](https://adobe.ly/aahealth)を再実行して、KPI 指標および変数の幅広いトレンドを監視します。
 
-*指標と変数が正しく機能していることを確認する方法について詳しくは、Adobe Analytics チャンピオンの Sarah Owen による[これらのヒント](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=ja)を参照してください。*
+*指標と変数が正しく機能していることを確認する方法について詳しくは、Adobe Analytics チャンピオンの Sarah Owen による[これらのヒント](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=ja)を参照してください。*
 
 ## &#x200B;3. サイトの更新されたセクションからのデータを徹底的に調べます
 
@@ -62,9 +62,9 @@ ht-degree: 62%
 
 指標または変数を最近追加または変更した場合は、ビジネス要件ドキュメント（BRD）およびソリューションデザインリファレンス（SDR）を更新する必要があります。
 
-実装に関するドキュメントがない場合は、変数のリストを書き出し、[このテンプレート &#x200B;](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=ja#implementation)を使用してBRDまたはSDRを作成します。
+実装に関するドキュメントがない場合は、変数のリストを書き出し、[このテンプレート &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document)を使用してBRDまたはSDRを作成します。
 
-## &#x200B;5. データ品質のギャップにすばやく対処できます
+## &#x200B;5. データ品質にギャップがある場合は、すぐに対処してください
 
 状況を評価し、データの修復計画を立てます。 その後、必要な変更を行い、ドキュメントを更新し、変更を関係者に通知します。
 

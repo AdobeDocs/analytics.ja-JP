@@ -34,25 +34,25 @@ topic_v2:
     internal-label: Implementation
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 73%
+source-wordcount: '399'
+ht-degree: 70%
 ---
 # 包括的レビュー（実装を年 2 回レビューするため）
 
 6 か月ごとに実装をレビューする必要があるのはなぜですか。 実装が常にお客様のビジネスニーズと整合していることを確実にする必要があるからです。 また、データが小さく、関係者の信頼を損なう大きなデータ問題が発生する前に、データ品質の問題に対処する必要があります。 6 か月ごとの完全なレビューに加えて、各 Web サイトのリリース後に、[重点レビュー](/help/implement/review/focused-review.md)を行う必要があります。
 
-## &#x200B;1. CDPの導入が、自社のビジネスニーズに完全に対応していることを確認してください
+## &#x200B;1. 導入がビジネスニーズに完全に対応していることを確認してください
 
-ビジネスオーナーやアナリストと会い、変化するビジネスニーズを確認します。 お客様の実装で現在満たされていないニーズや測定の機会については、KPI や測定計画を更新する方法を見つけ出してください。 [BRD と SDR](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=ja#implementation) に変更を記録してください。
+ビジネスオーナーやアナリストと会い、変化するビジネスニーズを確認します。 お客様の実装で現在満たされていないニーズや測定の機会については、KPI や測定計画を更新する方法を見つけ出してください。 [BRD と SDR](https://experienceleague.adobe.com/ja/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document) に変更を記録してください。
 
 ## &#x200B;2. 指標と変数が依然として適切に機能していることを確認し
 
 ビジネスにとって重要な順序で、すべての指標と変数を簡単に確認し、データが正しく収集されていることを確認します。 [上位 5 件の KPI &#x200B;](/help/implement/review/define-kpis.md#review)に関連付けられた、最も重要な指標や変数から開始します。 次に手順を示します。
 
-* ダッシュボードを作成して、指標と変数の月次トレンド ビューを表示します（または、各指標に[&#x200B; アラート &#x200B;](/help/components/alerts/alerts-overview.md)を設定します）。これにより、期待するデータを取得しており、データが正しいことを確認します。 不一致が見つかった場合は、データレイヤー、タグマネージャーのルールおよび処理ルールを調べて、その理由を見つけます。
-* [Analytics ヘルスダッシュボード](https://assets.adobe.com/public/8ff304bb-18e0-434b-54d1-39199422ba1c)を再実行して、指標と変数の広範なトレンドを監視します。
+* ダッシュボードを作成して、指標と変数の月次トレンド表示を表示します（または、各指標に[&#x200B; アラート &#x200B;](/help/components/alerts/alerts-overview.md)を設定します）。これにより、期待するデータを取得し、データが正しいことを確認します。 不一致が見つかった場合は、データレイヤー、タグマネージャーのルールおよび処理ルールを調べて、その理由を見つけます。
+* [Analytics ヘルスダッシュボード](https://adobe.ly/aahealth)を再実行して、指標と変数の広範なトレンドを監視します。
 
 不要な指標や変数で実装が膨らまないようにしましょう。 ビジネスで不要になった指標や変数は無効にしてください。 これらは、後で削除したり再利用したりできます。
 
